@@ -150,7 +150,7 @@
 					<img src="img/call-me-radio-button-group.png" alt="Call me when balance exceeds $10,000, Yes No">
 					<figcaption>図 1 Yes 及び No という選択肢の Call me when balance exceeds $10,000 ラジオグループ</figcaption>
 				</figure>
-				<p>各コンポーネントのラベルは "Yes" 及び "No" に制限すべきである。<a href="https://waic.jp/translations/WCAG22/Understanding/info-and-relationships">1.3.1 情報及び関係性</a>及び <a href="https://waic.jp/translations/WCAG22/Understanding/labels-or-instructions.html">3.3.2 ラベル又は説明</a>を満たすには、"Call me-" と書かれたテキストは支援技術に関係性を伝えるためにコーディングでき、この例では <code>fieldset</code> 及び <code>legend</code> を用いている。</p>
+				<p>各コンポーネントのラベルは "Yes" 及び "No" に制限すべきである。<a href="https://waic.jp/translations/WCAG22/Understanding/info-and-relationships">1.3.1 情報及び関係性</a>及び <a href="https://waic.jp/translations/WCAG22/Understanding/labels-or-instructions.html">3.3.2 ラベル又は指示</a>を満たすには、"Call me-" と書かれたテキストは支援技術に関係性を伝えるためにコーディングでき、この例では <code>fieldset</code> 及び <code>legend</code> を用いている。</p>
 				<p>ラベルがラジオボタンに隣接している文字列に制限されていない場合、何がラベルを構成するかという複数の解釈は、より統一されていない機能をもたらす。"Yes" だけが最初のラジオボタンのラベルではない場合、"Call me when balance exceeds $10,000" がそうだろうか？　もしくは、テキスト文字列の組み合わせだろうか？　その場合、順序は "Call me when balance exceeds $10,000 Yes" 又は "Yes, Call me when balance exceeds $10,000" だろうか？　テキスト文字列を組み合わせる選択は、連結の順序が意味に影響するため、スクリーンリーダーの利用者に悪影響を与えることがある。この例では、"No, call me when balance exceeds $10,000" はスクリーン・リーダーの利用者にとってとても
 わかりにくい可能性がある。</p>
 				<code>
@@ -216,7 +216,7 @@
 					<figcaption>図 6 Hated it と Loved it というラベルが両端にある五つのラジオボタンの行</figcaption>
 				</figure>
 				
-				<p>"Hated it" 及び "Loved it" の二つのラベルは、最初及び最後のラジオボタンに隣接しており、かつそれらのアクセシブルな名前 (accessible name) であるべきである。音声入力の利用者はこれらのいずれかのラベルを発話することでラジオボタンを選択し、矢印操作を使用して選択を変更できる (例「右矢印を押す」)。"Rate your response" はウィジェット全体を説明するテキストであり、(ここで <code class="language-html">legend</code> を使用することで) グループラベルとして関連付けられる。三つの中央のラジオボタンは可視のラベルを持たない。コード例では、3.3.2 ラベル又は説明を満たすために "Disliked"、"So-so" 及び "Liked" という title 属性を与えられている。</p>
+				<p>"Hated it" 及び "Loved it" の二つのラベルは、最初及び最後のラジオボタンに隣接しており、かつそれらのアクセシブルな名前 (accessible name) であるべきである。音声入力の利用者はこれらのいずれかのラベルを発話することでラジオボタンを選択し、矢印操作を使用して選択を変更できる (例「右矢印を押す」)。"Rate your response" はウィジェット全体を説明するテキストであり、(ここで <code class="language-html">legend</code> を使用することで) グループラベルとして関連付けられる。三つの中央のラジオボタンは可視のラベルを持たない。コード例では、3.3.2 ラベル又は指示を満たすために "Disliked"、"So-so" 及び "Liked" という title 属性を与えられている。</p>
 				<pre><code class="language-html">&lt;fieldset&gt;
   &lt;legend&gt;Rate your response&lt;/legend&gt;
   &lt;label for="hated"&gt;Hated it&lt;/label&gt;
