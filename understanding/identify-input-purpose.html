@@ -118,7 +118,7 @@
                </p>
                <p>この達成基準は <a href="https://waic.jp/translations/WCAG22/#input-purposes">WCAG 2.2 勧告のセクション 7</a> にある、ユーザインタフェースコンポーネントの入力目的の種類を定義し、プログラムによって特定可能でなければならない。これらの利用者の入力目的が存在し、それを技術がサポートしている場合、フィールドの目的はプログラムによって特定可能でなければならない。
                </p>
-               <p>HTML の <code>autocomplete</code> 属性は、一定数の特定の明確に定義された固定値のみを受け入れる。これにより、例えばコンテンツ制作者が特定のタイプの名前 (名前 (<code>autocomplete="name"</code>)、Given Name (<code>autocomplete="given-name"</code>)、Family Name (<code>autocomplete="family-name"</code>)、に加えてユーザ名 (<code>autocomplete="username"</code>) 及びニックネーム (<code>autocomplete="nickname"</code>)) を指定できるようにすることで、<code>type</code> 属性よりもよりきめ細かい定義又は目的の特定が可能になる。
+               <p>HTML の <code>autocomplete</code> 属性は、一定数の特定の明確に定義された固定値のみを受け入れる。これにより、例えばコンテンツ制作者が次のような特定の種類の名前を指定できるようにすることで、<code>type</code> 属性よりもさらにきめ細かく目的の定義又は特定が可能になる: 名前 (<code>autocomplete="name"</code>)、名 (<code>autocomplete="given-name"</code>)、名字 (<code>autocomplete="family-name"</code>)、加えてユーザ名 (<code>autocomplete="username"</code>) 及びニックネーム (<code>autocomplete="nickname"</code>)。
                </p>
                <p>この所定の定義の分類法を採用して再利用することで、ユーザエージェントと支援技術は、異なるモダリティで利用者に入力の目的を提示できる。例えば、読むのが困難な利用者を助けるために、支援技術は入力フィールドの隣に見慣れたアイコンを表示してもよい。誕生日ケーキのアイコンを <code>autocomplete="bday"</code> の入力フィールドの前に表示してもよいし、電話のアイコンを <code>autocomplete="tel"</code> の入力フィールドの前に表示してもよい。
                </p>
