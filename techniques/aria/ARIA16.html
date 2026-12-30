@@ -95,7 +95,7 @@
   
     <li>
       
-<a href="https://waic.jp/translations/WCAG22/Understanding/name-role-value">4.1.2: 名前 (name)・役割 (role)・値 (value)</a> (<a href="../general/G10">G10: Creating components using a technology that supports the accessibility … notification of changes</a>と併用する場合に<strong>十分なテクニック</strong>)
+<a href="https://waic.jp/translations/WCAG22/Understanding/name-role-value">4.1.2: 名前 (name)・役割 (role)・値 (value)</a> (<a href="../general/G10">G10: 名前 (name) 及び役割 (role) を取得し、利用者が設定可能なプロパティを直接設定可能にし、変化を通知するためにユーザエージェントが動作する、プラットフォームのアクセシビリティ API 機能をサポートするウェブコンテンツ技術を用いて、コンポーネントを作成する</a>と併用する場合に<strong>十分なテクニック</strong>)
     </li>
   
   </ul>
@@ -112,7 +112,7 @@
 <section id="description"><h2>解説</h2>
       <p>このテクニックの目的は、支援技術によって読み取ることができるユーザインタフェース コントロールの名前 (name) を提供することである。WAI-ARIA は、<code class="language-html">aria-labelledby</code> プロパティを使用して、セクション、描画、フォーム要素、画像などとテキストを関連付けるための方法を提供する。このテクニックでは、<code class="language-html">aria-labelledby</code> 属性を使用して、フォームフィールドなどのユーザインタフェース コントロールと、それをラベル付けするページ上のテキストとを関連付ける。
 </p>
-      <p><code class="language-html">aria-describedby</code> のように、<code class="language-html">aria-labelledby</code> は、スペース区切りのリストを使用して、ページの他の要素を指すように複数の id を受け入れることができる。この機能は、目の見える利用者がコントロールを識別するために周囲のコンテキストからの情報を使用する状況において、<code class="language-html">aria-labelledby</code> を特に有用にする。<a href="ARIA9">Using aria-labelledby to concatenate a label from several text nodes</a>でも、名前 (name) がページ上の他の複数のテキスト要素から構成される場合の事例を紹介している。
+      <p><code class="language-html">aria-describedby</code> のように、<code class="language-html">aria-labelledby</code> は、スペース区切りのリストを使用して、ページの他の要素を指すように複数の id を受け入れることができる。この機能は、目の見える利用者がコントロールを識別するために周囲のコンテキストからの情報を使用する状況において、<code class="language-html">aria-labelledby</code> を特に有用にする。<a href="ARIA9">複数のテキストノードをつなげて一つのラベルにするために、aria-labelledby を使用する</a>でも、名前 (name) がページ上の他の複数のテキスト要素から構成される場合の事例を紹介している。
 </p>
       <p>aria-labelledby の機能はネイティブな HTML の label 要素と似ているように見えるが、いくつか違いがある:
 </p>
@@ -146,7 +146,7 @@
       <section class="example" id="example-3-a-label-from-multiple-sources">
          <h3>事例 3: 複数のソースからのラベル</h3>
          
-            <p>次は、<code class="language-html">label</code> 要素を使用した複数の参照を伴う <code class="language-html">aria-labelledby</code> の事例である。<code class="language-html">aria-labelledby</code> を持つラベルに複数のソースを連結する方法の詳細については、<a href="ARIA9">Using ARIA labelledby to concatenate a label from several text nodes</a>を参照。
+            <p>次は、<code class="language-html">label</code> 要素を使用した複数の参照を伴う <code class="language-html">aria-labelledby</code> の事例である。<code class="language-html">aria-labelledby</code> を持つラベルに複数のソースを連結する方法の詳細については、<a href="ARIA9">複数のテキストノードをつなげて一つのラベルにするために、aria-labelledby を使用する</a>を参照。
 </p>
 <pre xml:space="preserve"><code class="language-html">&lt;label id="l1" for="f3"&gt;Notify me&lt;/label&gt;
 &lt;select name="amt" id="f3" aria-labelledby="l1 f3 l2"&gt;
@@ -175,13 +175,12 @@
    </section>
 
 <section id="related"><h2>関連テクニック</h2><ul>
-      <li><a href="../aria/ARIA10">ARIA10: Using aria-labelledby to provide a text alternative for non-text content</a></li>
-      <li><a href="../aria/ARIA6">ARIA6: Using aria-label to provide labels for objects</a></li>
-      <li><a href="../aria/ARIA9">ARIA9: Using aria-labelledby to concatenate a label from several text nodes</a></li>
-      <li><a href="../aria/ARIA7">ARIA7: Using aria-labelledby for link purpose</a></li>
-      <li><a href="../aria/ARIA13">ARIA13: Using aria-labelledby to name regions and landmarks</a></li>
-      <li><a href="../general/G92">G92: Providing long description for non-text content that serves the same
-          purpose and presents the same information</a></li>
+      <li><a href="../aria/ARIA10">ARIA10: 非テキストコンテンツに対してテキストによる代替を提供するために aria-labelledby を使用する</a></li>
+      <li><a href="../aria/ARIA6">ARIA6: オブジェクトのラベルを提供するために aria-label を使用する</a></li>
+      <li><a href="../aria/ARIA9">ARIA9: 複数のテキストノードをつなげて一つのラベルにするために、aria-labelledby を使用する</a></li>
+      <li><a href="../aria/ARIA7">ARIA7: リンクの目的を示すために aria-labelledby を使用する</a></li>
+      <li><a href="../aria/ARIA13">ARIA13: リージョンとランドマークに名前 (name) を付けるために、aria-labelledby を使用する</a></li>
+      <li><a href="../general/G92">G92: 非テキストコンテンツに対して、それと同じ目的を果たし、かつ同じ情報を示す長い説明を提供する</a></li>
    </ul></section>
 <section id="tests"><h2>検証</h2>
       <section class="procedure" id="procedure"><h3>手順</h3>

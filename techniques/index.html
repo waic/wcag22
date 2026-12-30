@@ -53,17 +53,17 @@
            <div class="box-i">
               <nav aria-label="page contents" class="navtoc">
                   <ul>
-                     <li><a href="#aria">ARIA Techniques</a></li>
-                     <li><a href="#client-side-script">Client-Side Script Techniques</a></li>
+                     <li><a href="#aria">ARIA のテクニック</a></li>
+                     <li><a href="#client-side-script">クライアントサイドスクリプトのテクニック</a></li>
                      <li><a href="#css">CSS のテクニック</a></li>
                      <li><a href="#failures">よくある失敗例</a></li>
                      <li><a href="#general">一般的なテクニック</a></li>
                      <li><a href="#html">HTML のテクニック</a></li>
-                     <li><a href="#pdf">PDF Techniques</a></li>
-                     <li><a href="#server-side-script">Server-Side Script Techniques</a></li>
-                     <li><a href="#smil">SMIL Techniques</a></li>
-                     <li><a href="#text">Plain-Text Techniques</a></li>
-                     <li><a href="#changelog">Change Log</a></li>
+                     <li><a href="#pdf">PDF のテクニック</a></li>
+                     <li><a href="#server-side-script">サーバサイドスクリプトのテクニック</a></li>
+                     <li><a href="#smil">SMIL のテクニック</a></li>
+                     <li><a href="#text">プレーンテキストのテクニック</a></li>
+                     <li><a href="#changelog">変更点</a></li>
                   </ul>
               </nav>
            </div>
@@ -79,172 +79,171 @@
 		</aside>
 		
 		
-  <h2 id="aria">ARIA Techniques<span class="permalink"><a href="#aria" aria-label="Permalink for ARIA Techniques" title="Permalink for ARIA Techniques"><span>§</span></a></span></h2>
+  <h2 id="aria">ARIA のテクニック<span class="permalink"><a href="#aria" aria-label="ARIA のテクニックへのパーマリンク" title="ARIA のテクニックへのパーマリンク"><span>§</span></a></span></h2>
 
     <ul class="toc-wcag-docs">
       
-      <li><a href="aria/ARIA1">ARIA1: Using the aria-describedby property to provide a descriptive label for user interface controls</a></li>
+      <li><a href="aria/ARIA1">ARIA1: ユーザインタフェース コントロールに対する説明ラベルを提供するために、aria-describedby プロパティを使用する</a></li>
       
-      <li><a href="aria/ARIA2">ARIA2: Identifying a required field with the aria-required property</a></li>
+      <li><a href="aria/ARIA2">ARIA2: aria-required プロパティによって必須項目を特定する</a></li>
       
-      <li><a href="aria/ARIA4">ARIA4: Using a WAI-ARIA role to expose the role of a user interface component</a></li>
+      <li><a href="aria/ARIA4">ARIA4: ユーザインタフェース コンポーネントの役割 (role) を明示するために、WAI-ARIA ロールを使用する</a></li>
       
-      <li><a href="aria/ARIA5">ARIA5: Using WAI-ARIA state and property attributes to expose the state of a user interface component</a></li>
+      <li><a href="aria/ARIA5">ARIA5: ユーザインタフェース コンポーネントの状態 (state) を明示するために、WAI-ARIA ステート及びプロパティ属性を使用する</a></li>
       
-      <li><a href="aria/ARIA6">ARIA6: Using aria-label to provide labels for objects</a></li>
+      <li><a href="aria/ARIA6">ARIA6: オブジェクトのラベルを提供するために aria-label を使用する</a></li>
       
-      <li><a href="aria/ARIA7">ARIA7: Using aria-labelledby for link purpose</a></li>
+      <li><a href="aria/ARIA7">ARIA7: リンクの目的を示すために aria-labelledby を使用する</a></li>
       
-      <li><a href="aria/ARIA8">ARIA8: Using aria-label for link purpose</a></li>
+      <li><a href="aria/ARIA8">ARIA8: リンクの目的を示すために aria-label を使用する</a></li>
       
-      <li><a href="aria/ARIA9">ARIA9: Using aria-labelledby to concatenate a label from several text nodes</a></li>
+      <li><a href="aria/ARIA9">ARIA9: 複数のテキストノードをつなげて一つのラベルにするために、aria-labelledby を使用する</a></li>
       
-      <li><a href="aria/ARIA10">ARIA10: Using aria-labelledby to provide a text alternative for non-text content</a></li>
+      <li><a href="aria/ARIA10">ARIA10: 非テキストコンテンツに対してテキストによる代替を提供するために aria-labelledby を使用する</a></li>
       
-      <li><a href="aria/ARIA11">ARIA11: Using ARIA landmarks to identify regions of a page</a></li>
+      <li><a href="aria/ARIA11">ARIA11: ページのリージョンを特定するために ARIA ランドマークを使用する</a></li>
       
-      <li><a href="aria/ARIA12">ARIA12: Using role=heading to identify headings</a></li>
+      <li><a href="aria/ARIA12">ARIA12: 見出しを特定するために role=heading を使用する</a></li>
       
-      <li><a href="aria/ARIA13">ARIA13: Using aria-labelledby to name regions and landmarks</a></li>
+      <li><a href="aria/ARIA13">ARIA13: リージョンとランドマークに名前 (name) を付けるために、aria-labelledby を使用する</a></li>
       
-      <li><a href="aria/ARIA14">ARIA14: Using aria-label to provide an invisible label where a visible label cannot be used</a></li>
+      <li><a href="aria/ARIA14">ARIA14: 可視ラベルが使用できない場所で不可視ラベルを提供するために、aria-label を使用する</a></li>
       
-      <li><a href="aria/ARIA15">ARIA15: Using aria-describedby to provide descriptions of images</a></li>
+      <li><a href="aria/ARIA15">ARIA15: 画像の説明を提供するために aria-describedby を使用する</a></li>
       
-      <li><a href="aria/ARIA16">ARIA16: Using aria-labelledby to provide a name for user interface controls</a></li>
+      <li><a href="aria/ARIA16">ARIA16: ユーザインタフェース コントロールの名前 (name) を提供するために、aria-labelledby を使用する</a></li>
       
-      <li><a href="aria/ARIA17">ARIA17: Using grouping roles to identify related form controls</a></li>
+      <li><a href="aria/ARIA17">ARIA17: 関連するフォームコントロールを特定するために、グルーピングロールを使用する</a></li>
       
-      <li><a href="aria/ARIA18">ARIA18: Using aria-alertdialog to Identify Errors</a></li>
+      <li><a href="aria/ARIA18">ARIA18: エラーを特定するために aria-alertdialog を使用する</a></li>
       
-      <li><a href="aria/ARIA19">ARIA19: Using ARIA role=alert or Live Regions to Identify Errors</a></li>
+      <li><a href="aria/ARIA19">ARIA19: エラーを特定するために、ARIA role=alert 又はライブリージョン (Live Regions) を使用する</a></li>
       
-      <li><a href="aria/ARIA20">ARIA20: Using the region role to identify a region of the page</a></li>
+      <li><a href="aria/ARIA20">ARIA20: ページのリージョンを特定するために region ロールを使用する</a></li>
       
-      <li><a href="aria/ARIA21">ARIA21: Using aria-invalid to Indicate An Error Field</a></li>
+      <li><a href="aria/ARIA21">ARIA21: エラーフィールドを示すために aria-invalid を使用する</a></li>
       
-      <li><a href="aria/ARIA22">ARIA22: Using role=status to present status messages</a></li>
+      <li><a href="aria/ARIA22">ARIA22: ステータスメッセージを提示するために role=status を使用する</a></li>
       
-      <li><a href="aria/ARIA23">ARIA23: Using role=log to identify sequential information updates</a></li>
+      <li><a href="aria/ARIA23">ARIA23: 逐次的な情報更新を識別するために role=log を使用する</a></li>
       
-      <li><a href="aria/ARIA24">ARIA24: Semantically identifying a font icon with role="img"</a></li>
+      <li><a href="aria/ARIA24">ARIA24: アイコンフォントを意味的に識別するために role="img" を使用する</a></li>
       
     </ul>
-  <h2 id="client-side-script">Client-Side Script Techniques<span class="permalink"><a href="#client-side-script" aria-label="Permalink for Client-Side Script Techniques" title="Permalink for Client-Side Script Techniques"><span>§</span></a></span></h2>
+  <h2 id="client-side-script">クライアントサイドスクリプトのテクニック<span class="permalink"><a href="#client-side-script" aria-label="クライアントサイドスクリプトのテクニックへのパーマリンク" title="クライアントサイドスクリプトのテクニックへのパーマリンク"><span>§</span></a></span></h2>
 
     <ul class="toc-wcag-docs">
       
-      <li><a href="client-side-script/SCR1">SCR1: Allowing the user to extend the default time limit</a></li>
+      <li><a href="client-side-script/SCR1">SCR1: 利用者が初期設定の制限時間を延長できるようにする</a></li>
       
-      <li><a href="client-side-script/SCR2">SCR2: Using redundant keyboard and mouse event handlers</a></li>
+      <li><a href="client-side-script/SCR2">SCR2: キーボード及びマウスのイベントハンドラを両方とも使用する</a></li>
       
-      <li><a href="client-side-script/SCR14">SCR14: Using scripts to make nonessential alerts optional</a></li>
+      <li><a href="client-side-script/SCR14">SCR14: 不可欠ではないアラートの表示を任意にするために、スクリプトを使用する</a></li>
       
-      <li><a href="client-side-script/SCR16">SCR16: Providing a script that warns the user a time limit is about to expire</a></li>
+      <li><a href="client-side-script/SCR16">SCR16: 制限時間が切れようとしていることを利用者に警告するスクリプトを提供する</a></li>
       
-      <li><a href="client-side-script/SCR18">SCR18: Providing client-side validation and alert</a></li>
+      <li><a href="client-side-script/SCR18">SCR18: クライアントサイドのバリデーション及びアラートを提供する</a></li>
       
-      <li><a href="client-side-script/SCR19">SCR19: Using an onchange event on a select element without causing a change of
-                    context</a></li>
+      <li><a href="client-side-script/SCR19">SCR19: select 要素の onchange イベントは、コンテキストの変化を引き起こすことのないように使用する</a></li>
       
-      <li><a href="client-side-script/SCR20">SCR20: Using both keyboard and other device-specific functions</a></li>
+      <li><a href="client-side-script/SCR20">SCR20: キーボードとその他のデバイス固有の機能を両方とも使用する</a></li>
       
-      <li><a href="client-side-script/SCR22">SCR22: Using scripts to control blinking and stop it in five seconds or less</a></li>
+      <li><a href="client-side-script/SCR22">SCR22: 点滅を制御し、5 秒以内に停止させるために、スクリプトを使用する</a></li>
       
-      <li><a href="client-side-script/SCR24">SCR24: Using progressive enhancement to open new windows on user request</a></li>
+      <li><a href="client-side-script/SCR24">SCR24: 利用者の要求に応じて新しいウィンドウを開くために、プログレッシブエンハンスメントを使用する</a></li>
       
-      <li><a href="client-side-script/SCR26">SCR26: Inserting dynamic content into the Document Object Model immediately following its trigger element</a></li>
+      <li><a href="client-side-script/SCR26">SCR26: 動的なコンテンツを、Document Object Model の、そのトリガーとなる要素の直後に挿入する</a></li>
       
-      <li><a href="client-side-script/SCR27">SCR27: Reordering page sections using the Document Object Model</a></li>
+      <li><a href="client-side-script/SCR27">SCR27: Document Object Model を用いて、ページ上にある複数のセクションを並び替える</a></li>
       
-      <li><a href="client-side-script/SCR28">SCR28: Using an expandable and collapsible menu to bypass block of content</a></li>
+      <li><a href="client-side-script/SCR28">SCR28: コンテンツのブロックをバイパスするために、展開可能及び折り畳み可能なメニューを使用する</a></li>
       
-      <li><a href="client-side-script/SCR29">SCR29: Adding keyboard-accessible actions to static HTML elements</a></li>
+      <li><a href="client-side-script/SCR29">SCR29: 静的な HTML 要素にキーボードアクセシブルなアクションを追加する</a></li>
       
-      <li><a href="client-side-script/SCR30">SCR30: Using scripts to change the link text</a></li>
+      <li><a href="client-side-script/SCR30">SCR30: リンクテキストを変更するために、スクリプトを使用する</a></li>
       
-      <li><a href="client-side-script/SCR31">SCR31: Using script to change the background color or border of the element with focus</a></li>
+      <li><a href="client-side-script/SCR31">SCR31: フォーカスのある要素の背景色又はボーダーを変更するために、スクリプトを使用する</a></li>
       
-      <li><a href="client-side-script/SCR32">SCR32: Providing client-side validation and adding error text via the DOM</a></li>
+      <li><a href="client-side-script/SCR32">SCR32: クライアントサイドのバリデーションを提供し、DOM を介してエラーテキストを追加する</a></li>
       
-      <li><a href="client-side-script/SCR33">SCR33: Using script to scroll content, and providing a mechanism to pause it</a></li>
+      <li><a href="client-side-script/SCR33">SCR33: コンテンツをスクロールし、かつそれを一時停止するメカニズムを提供するためにスクリプトを使用する</a></li>
       
-      <li><a href="client-side-script/SCR34">SCR34: Calculating size and position in a way that scales with text size</a></li>
+      <li><a href="client-side-script/SCR34">SCR34: テキストサイズに応じて拡大縮小するように、サイズ及びポジションを定める</a></li>
       
-      <li><a href="client-side-script/SCR35">SCR35: Making actions keyboard accessible by using the onclick event of anchors and buttons</a></li>
+      <li><a href="client-side-script/SCR35">SCR35: アンカー及びボタンの onclick イベントを用いて、アクションをキーボード操作可能にする</a></li>
       
-      <li><a href="client-side-script/SCR36">SCR36: Providing a mechanism to allow users to display moving, scrolling, or auto-updating text in a static window or area</a></li>
+      <li><a href="client-side-script/SCR36">SCR36: 静的なウィンドウ又は領域にある、動きのあるテキスト、スクロールするテキスト、又は自動更新されるテキストを利用者が表示できるメカニズムを提供する</a></li>
       
-      <li><a href="client-side-script/SCR38">SCR38: Creating a conforming alternate version for a web page designed with progressive enhancement</a></li>
+      <li><a href="client-side-script/SCR38">SCR38: プログレッシブエンハンスメントで設計されたウェブページに対して、適合している代替版を作成する</a></li>
       
-      <li><a href="client-side-script/SCR39">SCR39: Making content on focus or hover hoverable, dismissible, and persistent</a></li>
+      <li><a href="client-side-script/SCR39">SCR39: フォーカス又はホバー時のコンテンツをホバー可能、非表示可能及び表示が継続されるようにする</a></li>
       
     </ul>
-  <h2 id="css">CSS のテクニック<span class="permalink"><a href="#css" aria-label="Permalink for CSS Techniques" title="Permalink for CSS Techniques"><span>§</span></a></span></h2>
+  <h2 id="css">CSS のテクニック<span class="permalink"><a href="#css" aria-label="CSS のテクニックへのパーマリンク" title="CSS のテクニックへのパーマリンク"><span>§</span></a></span></h2>
 
     <ul class="toc-wcag-docs">
       
-      <li><a href="css/C6">C6: Positioning content based on structural markup</a></li>
+      <li><a href="css/C6">C6: 構造を示すマークアップに基づいてコンテンツを配置する</a></li>
       
-      <li><a href="css/C7">C7: Using CSS to hide a portion of the link text</a></li>
+      <li><a href="css/C7">C7: リンクテキストの一部を非表示にするために、CSS を使用する</a></li>
       
-      <li><a href="css/C8">C8: Using CSS letter-spacing to control spacing within a word</a></li>
+      <li><a href="css/C8">C8: 単語内の文字間隔を制御するために、CSS の letter-spacing を使用する</a></li>
       
-      <li><a href="css/C9">C9: Using CSS to include decorative images</a></li>
+      <li><a href="css/C9">C9: 装飾目的の画像を付加するために、CSS を使用する</a></li>
       
-      <li><a href="css/C12">C12: Using percent for font sizes</a></li>
+      <li><a href="css/C12">C12: フォントサイズにパーセントを使用する</a></li>
       
-      <li><a href="css/C13">C13: Using named font sizes</a></li>
+      <li><a href="css/C13">C13: 名前付きフォントサイズを使用する</a></li>
       
-      <li><a href="css/C14">C14: Using em units for font sizes</a></li>
+      <li><a href="css/C14">C14: フォントサイズに em 単位を使用する</a></li>
       
-      <li><a href="css/C15">C15: Using CSS to change the presentation of a user interface component when it receives focus</a></li>
+      <li><a href="css/C15">C15: ユーザインタフェースコンポーネントがフォーカスを受けとったときの提示を変更するために、CSS を使用する</a></li>
       
-      <li><a href="css/C17">C17: Scaling form elements which contain text</a></li>
+      <li><a href="css/C17">C17: テキストを含むフォーム要素を拡大縮小する</a></li>
       
-      <li><a href="css/C18">C18: Using CSS margin and padding rules instead of spacer images for layout design</a></li>
+      <li><a href="css/C18">C18: レイアウトデザインのためのスペーサー画像ではなく、CSS のマージンとパディング規則を使用する</a></li>
       
-      <li><a href="css/C19">C19: Specifying alignment either to the left or right in CSS</a></li>
+      <li><a href="css/C19">C19: CSS でテキストの配置を左寄せ又は右寄せに指定する</a></li>
       
-      <li><a href="css/C20">C20: Using relative measurements to set column widths so that lines can average 80 characters or less when the browser is resized</a></li>
+      <li><a href="css/C20">C20: ブラウザがサイズ変更されるときに、行が平均で 80 字以下になるようなカラムの幅を設定するために、相対長さを使用する</a></li>
       
-      <li><a href="css/C21">C21: Specifying line spacing in CSS</a></li>
+      <li><a href="css/C21">C21: 行送り幅を CSS で指定する</a></li>
       
-      <li><a href="css/C22">C22: Using CSS to control visual presentation of text</a></li>
+      <li><a href="css/C22">C22: テキストの視覚的提示を制御するために、CSS を使用する</a></li>
       
-      <li><a href="css/C23">C23: Specifying text and background colors of secondary content such as banners, features and navigation in CSS while not specifying text and background colors of the main content</a></li>
+      <li><a href="css/C23">C23: メインコンテンツのテキスト及び背景の色を指定せず、バナー、機能、ナビゲーションなどの補助的なコンテンツのテキスト及び背景の色を CSS で指定する</a></li>
       
-      <li><a href="css/C24">C24: Using percentage values in CSS for container sizes</a></li>
+      <li><a href="css/C24">C24: コンテナのサイズに CSS のパーセント値を使用する</a></li>
       
-      <li><a href="css/C25">C25: Specifying borders and layout in CSS to delineate areas of a web page while not specifying text and text-background colors</a></li>
+      <li><a href="css/C25">C25: テキスト及び背景の色は指定せずに、ウェブページの各領域の範囲を明確にするためのボーダー及びレイアウトを CSS で指定する</a></li>
       
-      <li><a href="css/C27">C27: Making the DOM order match the visual order</a></li>
+      <li><a href="css/C27">C27: DOM の順序を視覚的順序と一致させる</a></li>
       
-      <li><a href="css/C28">C28: Specifying the size of text containers using em units</a></li>
+      <li><a href="css/C28">C28: em 単位を用いて、テキストコンテナのサイズを指定する</a></li>
       
-      <li><a href="css/C29">C29: Using a style switcher to provide a conforming alternate version</a></li>
+      <li><a href="css/C29">C29: 適合している代替版を提供するために、スタイルスイッチャーを使用する</a></li>
       
-      <li><a href="css/C30">C30: Using CSS to replace text with images of text and providing user interface controls to switch</a></li>
+      <li><a href="css/C30">C30: テキストを文字画像に置き換えるために CSS を利用し、切り替えのためのユーザインタフェースコントロールを提供する</a></li>
       
-      <li><a href="css/C31">C31: Using CSS Flexbox to reflow content</a></li>
+      <li><a href="css/C31">C31: コンテンツをリフローするために CSS Flexbox を使用する</a></li>
       
-      <li><a href="css/C32">C32: Using media queries and grid CSS to reflow columns</a></li>
+      <li><a href="css/C32">C32: メディアクエリとグリッド CSS を使用して列をリフローする</a></li>
       
-      <li><a href="css/C33">C33: Allowing for Reflow with Long URLs and Strings of Text</a></li>
+      <li><a href="css/C33">C33: 長い URL 及びテキスト文字列をリフローできるようにする</a></li>
       
-      <li><a href="css/C34">C34: Using media queries to un-fixing sticky headers / footers</a></li>
+      <li><a href="css/C34">C34: 固定されていないスティッキーヘッダー/フッターに、メディアクエリを使用する</a></li>
       
-      <li><a href="css/C35">C35: Allowing for text spacing without wrapping</a></li>
+      <li><a href="css/C35">C35: 折り返しのないテキストの間隔を見込む</a></li>
       
-      <li><a href="css/C36">C36: Allowing for text spacing override</a></li>
+      <li><a href="css/C36">C36: テキスト間隔を上書きできるようにする</a></li>
       
-      <li><a href="css/C37">C37: Using CSS max-width and height to fit images</a></li>
+      <li><a href="css/C37">C37: 画像を収めるために、CSS の max-width 及び height を使用する</a></li>
       
-      <li><a href="css/C38">C38: Using CSS width, max-width and flexbox to fit labels and inputs</a></li>
+      <li><a href="css/C38">C38: ラベルと入力欄を収めるために、CSS の width、max-width、及び flexbox を使用する</a></li>
       
-      <li><a href="css/C39">C39: Using the CSS reduce-motion query to prevent motion</a></li>
+      <li><a href="css/C39">C39: モーションの防止に CSS reduce-motion クエリを使用する</a></li>
       
-      <li><a href="css/C40">C40: Creating a two-color focus indicator to ensure sufficient contrast with all components</a></li>
+      <li><a href="css/C40">C40: 全てのコンポーネントで十分なコントラスト比を確保するために 2 色のフォーカスインジケータを作成する</a></li>
       
       <li><a href="css/C41">C41: コンポーネント内に堅固なフォーカスインジケータを作成する</a></li>
       
@@ -255,206 +254,177 @@
       <li><a href="css/C45">C45: CSS の :focus-visible を用いてキーボードフォーカス表示を提供する</a></li>
       
     </ul>
-  <h2 id="failures">よくある失敗例<span class="permalink"><a href="#failures" aria-label="Permalink for Common Failures" title="Permalink for Common Failures"><span>§</span></a></span></h2>
+  <h2 id="failures">よくある失敗例<span class="permalink"><a href="#failures" aria-label="よくある失敗例へのパーマリンク" title="よくある失敗例へのパーマリンク"><span>§</span></a></span></h2>
 
     <ul class="toc-wcag-docs">
       
-      <li><a href="failures/F1">F1: Failure of Success Criterion 1.3.2 due to changing the meaning of content by
-                    positioning information with CSS</a></li>
+      <li><a href="failures/F1">F1: 達成基準 1.3.2 の失敗例 － CSS で情報を配置することにより、コンテンツの意味を変えている</a></li>
       
-      <li><a href="failures/F2">F2: Failure of Success Criterion 1.3.1 due to using changes in text presentation to convey information without using the appropriate markup or text</a></li>
+      <li><a href="failures/F2">F2: 達成基準 1.3.1 の失敗例 － 情報を伝えるために、適切なマークアップ又はテキストを用いずに、テキストの提示の変化を使用している</a></li>
       
-      <li><a href="failures/F3">F3: Failure of Success Criterion 1.1.1 due to using CSS to include images that convey
-                    important information</a></li>
+      <li><a href="failures/F3">F3: 達成基準 1.1.1 の失敗例 － 重要な情報を伝える画像を付加するために、CSS を使用している</a></li>
       
-      <li><a href="failures/F7">F7: Failure of Success Criterion 2.2.2 due to an object or applet … for more than five seconds</a></li>
+      <li><a href="failures/F7">F7: 達成基準 2.2.2 の失敗例 － 5 秒よりも長く点滅するコンテンツを一時停止するメカニズムなしでコンテンツを点滅しているオブジェクト又はアプレット</a></li>
       
-      <li><a href="failures/F8">F8: Failure of Success Criterion 1.2.2 due to captions omitting some dialogue or important
-                    sound effects</a></li>
+      <li><a href="failures/F8">F8: 達成基準 1.2.2 の失敗例 － 一部の会話又は重要な効果音を省略しているキャプション</a></li>
       
-      <li><a href="failures/F9">F9: Failure of Success Criterion 3.2.5 due to changing the context when the user removes focus from a form element</a></li>
+      <li><a href="failures/F9">F9: 達成基準 3.2.5 の失敗例 － 利用者がフォーカスをフォーム要素から移動するときにコンテキストを変化させる</a></li>
       
-      <li><a href="failures/F10">F10: Failure of Success Criterion 2.1.2 and Conformance Requirement 5 due to combining multiple content formats in a way
-                    that traps users inside one format type</a></li>
+      <li><a href="failures/F10">F10: 達成基準 2.1.2 及び 適合要件 5 の失敗例 － 利用者を一つのフォーマット型の中に閉じ込める方法で、複数のコンテンツフォーマットを組み合わせている</a></li>
       
-      <li><a href="failures/F12">F12: Failure of Success Criterion 2.2.5 due to having a session time limit without a mechanism … re-authentication</a></li>
+      <li><a href="failures/F12">F12: 達成基準 2.2.5 の失敗例 － 利用者の入力を保存し、再認証時にその情報を再確立するためのメカニズムなしに、セッションの制限時間がある</a></li>
       
-      <li><a href="failures/F13">F13: Failure of Success Criterion 1.1.1 and 1.4.1 due to having a text alternative that does not
-                    include information that is conveyed by color differences in the image</a></li>
+      <li><a href="failures/F13">F13: 達成基準 1.1.1 及び 1.4.1 の失敗例 － 画像の色の違いで伝られる情報が含まれないテキストによる代替を持っている</a></li>
       
-      <li><a href="failures/F14">F14: Failure of Success Criterion 1.3.3 due to identifying content only by its shape or
-                    location</a></li>
+      <li><a href="failures/F14">F14: 達成基準 1.3.3 の失敗例 － 形状又は位置のみでコンテンツを特定している</a></li>
       
-      <li><a href="failures/F15">F15: Failure of Success Criterion 4.1.2 due to implementing custom controls that do not use an accessibility API for the technology, or do so incompletely</a></li>
+      <li><a href="failures/F15">F15: 達成基準 4.1.2 の失敗例 － ウェブコンテンツ技術のアクセシビリティ API を用いていない、又は不完全なカスタムコントロールを実装している</a></li>
       
-      <li><a href="failures/F16">F16: Failure of Success Criterion 2.2.2 due to including scrolling content where movement is not essential to the activity without also including a mechanism to pause and restart the content</a></li>
+      <li><a href="failures/F16">F16: 達成基準 2.2.2 の失敗例 － コンテンツを一時停止及び再開するメカニズムなしで、動きが操作に不可欠ではないところにスクロールするコンテンツを含んでいる</a></li>
       
-      <li><a href="failures/F19">F19: Failure of Conformance Requirement 1 due to not providing a method for the user to find the alternative conforming version of a non-conforming web page</a></li>
+      <li><a href="failures/F19">F19: 適合要件 1 の失敗例 － 利用者に対して、不適合なウェブページの適合している代替版を見つける手段を提供していない</a></li>
       
-      <li><a href="failures/F20">F20: Failure of Success Criterion 1.1.1 and 4.1.2 due to not updating text alternatives when
-                    changes to non-text content occur</a></li>
+      <li><a href="failures/F20">F20: 達成基準 1.1.1 及び達成基準 4.1.2 の失敗例 － 非テキストコンテンツへの変更が発生するときにテキストによる代替を更新していない</a></li>
       
-      <li><a href="failures/F22">F22: Failure of Success Criterion 3.2.5 due to opening windows that are not requested by the
-                    user</a></li>
+      <li><a href="failures/F22">F22: 達成基準 3.2.5 の失敗例 － 利用者が要求していないウィンドウを開く</a></li>
       
-      <li><a href="failures/F23">F23: Failure of 1.4.2 due to playing a sound longer than 3 seconds where there is no mechanism to turn it off</a></li>
+      <li><a href="failures/F23">F23: 達成基準 1.4.2 の失敗例 － 3 秒よりも長く音声を再生していて、音声を止めるメカニズムがない</a></li>
       
-      <li><a href="failures/F24">F24: Failure of Success Criterion 1.4.3, 1.4.6 and 1.4.8 due to specifying foreground colors without
-      specifying background colors or vice versa</a></li>
+      <li><a href="failures/F24">F24: 達成基準 1.4.3、1.4.6 及び 1.4.8 の失敗例 － 背景色を指定せずに前景色を指定する (又は、前景色を指定せずに背景色を指定する)</a></li>
       
-      <li><a href="failures/F25">F25: Failure of Success Criterion 2.4.2 due to the title of a web page not identifying the
-                    contents</a></li>
+      <li><a href="failures/F25">F25: 達成基準 2.4.2 の失敗例 － コンテンツを特定しないウェブページのタイトル</a></li>
       
-      <li><a href="failures/F26">F26: 
-          Failure of Success Criterion 1.3.3 due to using a graphical symbol alone to convey information</a></li>
+      <li><a href="failures/F26">F26: 達成基準 1.3.3 の失敗例 － 情報を伝えるために、グラフィカルなシンボルのみを使用している</a></li>
       
-      <li><a href="failures/F30">F30: Failure of Success Criterion 1.1.1 and 1.2.1 due to using text alternatives that are not
-                    alternatives (e.g., filenames or placeholder text)</a></li>
+      <li><a href="failures/F30">F30: 達成基準 1.1.1 及び達成基準 1.2.1 の失敗例 － 代替ではないテキストによる代替を使用している (ファイル名、プレースホルダーテキストなど)</a></li>
       
-      <li><a href="failures/F31">F31: Failure of Success Criterion 3.2.4 due to using two different labels for the same function on different web pages within a set of web pages </a></li>
+      <li><a href="failures/F31">F31: 達成基準 3.2.4 の失敗例 － ウェブページ一式の中で異なるウェブページ上の同じ機能に対して、二つの異なるラベルを使用している</a></li>
       
-      <li><a href="failures/F32">F32: Failure of Success Criterion 1.3.2 due to using white space characters to control
-                    spacing within a word</a></li>
+      <li><a href="failures/F32">F32: 達成基準 1.3.2 の失敗例 － 単語内の間隔を制御するために、空白文字を使用している</a></li>
       
-      <li><a href="failures/F33">F33: Failure of Success Criterion 1.3.1 and 1.3.2 due to using white space characters to
-                    create multiple columns in plain text content</a></li>
+      <li><a href="failures/F33">F33: 達成基準 1.3.1 及び達成基準 1.3.2 の失敗例 － プレーンテキストのコンテンツで複数の段組みを作成するために、空白文字を使用している</a></li>
       
-      <li><a href="failures/F34">F34: Failure of Success Criterion 1.3.1 and 1.3.2 due to using white space characters to
-                    format tables in plain text content</a></li>
+      <li><a href="failures/F34">F34: 達成基準 1.3.1 及び達成基準 1.3.2 の失敗例 － プレーンテキストのコンテンツでテーブルの書式を整えるために、空白文字を使用している</a></li>
       
-      <li><a href="failures/F36">F36: Failure of Success Criterion 3.2.2 due to automatically submitting a form and … given a value</a></li>
+      <li><a href="failures/F36">F36: 達成基準 3.2.2 の失敗例 － フォームの最後のフィールドに値を与えたときに、自動的にフォームを送信し、事前の予告なしに新しいコンテンツを提示している</a></li>
       
-      <li><a href="failures/F37">F37: Failure of Success Criterion 3.2.2 due to launching a new window without prior warning
-                    when the selection of a radio button, check box or select list is changed</a></li>
+      <li><a href="failures/F37">F37: 達成基準 3.2.2 の失敗例 － ラジオボタン、チェックボックス、又はセレクトリストの選択を変更すると、事前の予告なしに新しいウィンドウを開いている</a></li>
       
-      <li><a href="failures/F38">F38: Failure of Success Criterion 1.1.1 due to not marking up decorative images in HTML in a way that allows assistive technology to ignore them</a></li>
+      <li><a href="failures/F38">F38: 達成基準 1.1.1 の失敗例 － 支援技術が装飾的な画像を無視できる方法で、HTML でその画像をマークアップしていない</a></li>
       
-      <li><a href="failures/F39">F39: Failure of Success Criterion 1.1.1 due to providing a text alternative that is not null (e.g., alt="spacer" or alt="image") for images that should be ignored by assistive technology</a></li>
+      <li><a href="failures/F39">F39: 達成基準 1.1.1 の失敗例 － 支援技術によって無視されることが望ましい画像に対して、空ではないテキストによる代替を提供している (例: alt="spacer" 又は alt="image")</a></li>
       
-      <li><a href="failures/F40">F40: Failure due to using meta redirect with a time limit
-        </a></li>
+      <li><a href="failures/F40">F40: 失敗例 － 制限時間付きの meta 要素リダイレクトを使用している</a></li>
       
-      <li><a href="failures/F41">F41: Failure of Success Criterion 2.2.1, 2.2.4, and 3.2.5 due to using meta refresh to reload the page</a></li>
+      <li><a href="failures/F41">F41: 達成基準 2.2.1、達成基準 2.2.4、及び達成基準 3.2.5 の失敗例 － ページを再読み込みするために、meta 要素リフレッシュを使用している</a></li>
       
-      <li><a href="failures/F42">F42: Failure of Success Criteria 1.3.1, 2.1.1, 2.1.3, or 4.1.2 when emulating links</a></li>
+      <li><a href="failures/F42">F42: 達成基準 1.3.1、達成基準 2.1.1、達成基準 2.1.3、又は達成基準 4.1.2 の失敗例 － リンクをエミュレートしている</a></li>
       
-      <li><a href="failures/F43">F43: Failure of Success Criterion 1.3.1 due to using structural markup in a way that does
-                    not represent relationships in the content</a></li>
+      <li><a href="failures/F43">F43: 達成基準 1.3.1 の失敗例 － コンテンツにおける関係を表さない方法で、構造的なマークアップを使用している</a></li>
       
-      <li><a href="failures/F44">F44: Failure of Success Criterion 2.4.3 due to using tabindex to create a tab order that
-        	does not preserve meaning and operability</a></li>
+      <li><a href="failures/F44">F44: 達成基準 2.4.3 の失敗例 － 意味及び操作性を保持しないタブ順序を作成するために、tabindex 属性を使用している</a></li>
       
-      <li><a href="failures/F46">F46: Failure of Success Criterion 1.3.1 due to using th elements, … layout tables</a></li>
+      <li><a href="failures/F46">F46: 達成基準 1.3.1 の失敗例 － レイアウトテーブルで、th 要素、caption 要素、又は空ではない summary 属性を使用している</a></li>
       
-      <li><a href="failures/F48">F48: Failure of Success Criterion 1.3.1 due to using the pre element to markup
-                    tabular information</a></li>
+      <li><a href="failures/F48">F48: 達成基準 1.3.1 の失敗例 － 表形式の情報をマークアップするために、pre 要素を使用している</a></li>
       
-      <li><a href="failures/F49">F49: 
-          Failure of Success Criterion 1.3.2 due to using an HTML layout table that does not make sense when linearized  </a></li>
+      <li><a href="failures/F49">F49: 達成基準 1.3.2 の失敗例 － 線形化したときに、意味を成さない HTML のレイアウトテーブルを使用している</a></li>
       
-      <li><a href="failures/F50">F50: Failure of Success Criterion 2.2.2 due to a script that causes a blink effect without a
-                    mechanism to stop the blinking at 5 seconds or less</a></li>
+      <li><a href="failures/F50">F50: 達成基準 2.2.2 の失敗例 － 5 秒以内に点滅を停止するメカニズムなしに、点滅効果を引き起こすスクリプト</a></li>
       
-      <li><a href="failures/F52">F52: Failure of Success Criterion 3.2.5 due to opening a new window as soon as a new page is loaded</a></li>
+      <li><a href="failures/F52">F52: 達成基準 3.2.5 の失敗例 － 新しいページを読み込むのと同時に、新しいウィンドウを開いている</a></li>
       
-      <li><a href="failures/F54">F54: Failure of Success Criterion 2.1.1 due to using only pointing-device-specific event
-                    handlers (including gesture) for a function</a></li>
+      <li><a href="failures/F54">F54: 達成基準 2.1.1 の失敗例 － ある機能に (ジェスチャを含む) ポインティングデバイス特有のイベントハンドラのみを使用している</a></li>
       
-      <li><a href="failures/F55">F55: Failure of Success Criteria 2.1.1, 2.4.7, 2.4.13, and 3.2.1 due to using script to remove focus when focus is received</a></li>
+      <li><a href="failures/F55">F55: 達成基準 2.1.1、達成基準 2.4.7、達成基準 2.4.13、及び達成基準 3.2.1 の失敗例 － フォーカスを受け取ったときに、フォーカスを取り除くために、スクリプトを使用している</a></li>
       
-      <li><a href="failures/F58">F58: Failure of Success Criterion 2.2.1 due to using server-side techniques to automatically
-                    redirect pages after a time-out</a></li>
+      <li><a href="failures/F58">F58: 達成基準 2.2.1 の失敗例 － タイムアウト後にページを自動的にリダイレクトするために、サーバーサイドの手法を使用している</a></li>
       
-      <li><a href="failures/F59">F59: Failure of Success Criterion 4.1.2 due to using script to make div or span a user interface control in HTML without providing a role for the control</a></li>
+      <li><a href="failures/F59">F59: 達成基準 4.1.2 の失敗例 － コントロールに役割 (role) を提供せずに、HTML の div 要素又は span 要素をユーザインタフェースコントロールにするために、スクリプトを用いている</a></li>
       
-      <li><a href="failures/F60">F60: Failure of Success Criterion 3.2.5 due to launching a new window when a user enters
-                    text into an input field</a></li>
+      <li><a href="failures/F60">F60: 達成基準 3.2.5 の失敗例 － 利用者が入力フィールドにテキストを入力したときに新しいウィンドウを開く</a></li>
       
-      <li><a href="failures/F61">F61: Failure of Success Criterion 3.2.5 due to complete change of main content through an
-                    automatic update that the user cannot disable from within the content</a></li>
+      <li><a href="failures/F61">F61: 達成基準 3.2.5 の失敗例 － 利用者がコンテンツの中から無効にできない自動的な更新によってメインコンテンツの変更を完了する</a></li>
       
-      <li><a href="failures/F63">F63: Failure of Success Criterion 2.4.4 due to providing link context only in content that is not related to the link</a></li>
+      <li><a href="failures/F63">F63: 達成基準 2.4.4 の失敗例 － リンクと関係のないコンテンツにのみ、リンクのコンテキストを提供している</a></li>
       
-      <li><a href="failures/F65">F65: Failure of Success Criterion 1.1.1 due to omitting the alt attribute or text alternative on img elements, area elements, and input elements of type "image"</a></li>
+      <li><a href="failures/F65">F65: 達成基準 1.1.1 の失敗例 － img 要素、area 要素、及び type "image" の input 要素の alt 属性又はテキストによる代替を省略している</a></li>
       
-      <li><a href="failures/F66">F66: Failure of Success Criterion 3.2.3 due to presenting navigation links in a different relative order on different pages</a></li>
+      <li><a href="failures/F66">F66: 達成基準 3.2.3 の失敗例 － 異なるページでさまざまな相対的な順序でナビゲーションリンクを提示している</a></li>
       
-      <li><a href="failures/F67">F67: Failure of Success Criterion 1.1.1 and 1.2.1 due to providing long descriptions for non-text content that does not serve the same purpose or does not present the same information</a></li>
+      <li><a href="failures/F67">F67: 達成基準 1.1.1 及び達成基準 1.2.1 の失敗例 － 非テキストコンテンツに対して、同じ目的を果たしていない、又は同じ情報を提示していない長い説明を提供している</a></li>
       
-      <li><a href="failures/F68">F68: Failure of Success Criterion 4.1.2 due to a user interface control not having a programmatically determined name
-   </a></li>
+      <li><a href="failures/F68">F68: 達成基準 4.1.2 の失敗例 － プログラムによる解釈が可能な名前 (name) を持っていないユーザインタフェース コントロール</a></li>
       
-      <li><a href="failures/F69">F69: Failure of Success Criterion 1.4.4 when resizing visually rendered text up to 200 percent causes the text, image or controls to be clipped, truncated or obscured</a></li>
+      <li><a href="failures/F69">F69: 達成基準 1.4.4 の失敗例 － 視覚的にレンダリングされたテキストを 200% まで拡大するときに、テキスト、画像又はコントロールが、切り取られたり、端が欠けたり、又は覆い隠されたりする</a></li>
       
-      <li><a href="failures/F71">F71: Failure of Success Criterion 1.1.1 due to using text look-alikes to represent text without providing a text alternative</a></li>
+      <li><a href="failures/F71">F71: 達成基準 1.1.1 の失敗例 － テキストを表すために、テキストによる代替を提供せずに、テキストのようなものを使用している</a></li>
       
-      <li><a href="failures/F72">F72: Failure of Success Criterion 1.1.1 due to using ASCII art without providing a text alternative</a></li>
+      <li><a href="failures/F72">F72: 達成基準 1.1.1 の失敗例 － テキストによる代替を提供せずに、ASCII アートを用いている</a></li>
       
-      <li><a href="failures/F73">F73: Failure of Success Criterion 1.4.1 due to creating links that are not visually evident without color vision</a></li>
+      <li><a href="failures/F73">F73: 達成基準 1.4.1 の失敗例 － 色覚なしで視覚的にはっきりと分からないリンクを作成する</a></li>
       
-      <li><a href="failures/F74">F74: Failure of  Success Criterion 1.2.2 and 1.2.8 due to not labeling a synchronized media alternative to text as an alternative</a></li>
+      <li><a href="failures/F74">F74: 達成基準 1.2.2 及び達成基準 1.2.8 の失敗例 － テキストに対する同期したメディアによる代替を、代替としてラベル付けしていない</a></li>
       
-      <li><a href="failures/F75">F75: Failure of Success Criterion 1.2.2 by providing synchronized media without captions when the synchronized media presents more information than is presented on the page</a></li>
+      <li><a href="failures/F75">F75: 達成基準 1.2.2 の失敗例 － 同期したメディアがページ上にある情報よりも多くの情報を提示するときに、キャプションなしで同期したメディアを提供している</a></li>
       
-      <li><a href="failures/F78">F78: Failure of Success Criterion 1.4.11, 2.4.7 and 2.4.13 due to styling element outlines and borders in a way that
-      removes or renders non-visible the visual focus indicator</a></li>
+      <li><a href="failures/F78">F78: 達成基準 1.4.11、2.4.7 及び 2.4.13 の失敗例 － 視覚的なフォーカスインジケータを除去する又は不可視にするような方法で、要素のアウトライン及びボーダーをスタイル指定する</a></li>
       
-      <li><a href="failures/F79">F79: Failure of Success Criterion 4.1.2 due to the focus state of a user interface component not being programmatically determinable or no notification of change of focus state available</a></li>
+      <li><a href="failures/F79">F79: 達成基準 4.1.2 の失敗例 － プログラムによる解釈が可能ではない、又は変更の通知が利用可能ではないようなユーザインタフェース コンポーネントのフォーカス状態</a></li>
       
-      <li><a href="failures/F80">F80: Failure of Success Criterion 1.4.4 when text-based form controls do not resize when visually rendered text is resized up to 200%</a></li>
+      <li><a href="failures/F80">F80: 達成基準 1.4.4 の失敗例 － 視覚的にレンダリングされたテキストを 200% まで拡大するときに、テキストベースのフォームコントロールのサイズが変更されない</a></li>
       
-      <li><a href="failures/F81">F81: Failure of Success Criterion 1.4.1 due to identifying required or error fields using color differences only</a></li>
+      <li><a href="failures/F81">F81: 達成基準 1.4.1 の失敗例 － 色の違いだけで、必須又はエラーフィールドを特定している</a></li>
       
-      <li><a href="failures/F82">F82: Failure of Success Criterion 3.3.2 by visually formatting a set of phone number fields but not including a text label</a></li>
+      <li><a href="failures/F82">F82: 達成基準 3.3.2 の失敗例 － 電話番号のフィールド一式を視覚的にフォーマットしているが、テキストラベルを含んでいない</a></li>
       
-      <li><a href="failures/F83">F83: Failure of Success Criterion 1.4.3 and 1.4.6 due to using background images that do not provide sufficient contrast with foreground text (or images of text)</a></li>
+      <li><a href="failures/F83">F83: 達成基準 1.4.3 及び 1.4.6 の失敗例 － 前景のテキスト (又は文字画像) との十分なコントラストを提供しない背景画像を使用している</a></li>
       
-      <li><a href="failures/F84">F84: Failure of Success Criterion 2.4.9 due to using a non-specific link such as "click here" or "more" without a mechanism to change the link text to specific text.</a></li>
+      <li><a href="failures/F84">F84: 達成基準 2.4.9 の失敗例 － リンクテキストを具体的なテキストに変更するメカニズムなしで、「ここをクリック」又は「続きを読む」などの不明確なリンクを使用している</a></li>
       
-      <li><a href="failures/F85">F85: Failure of Success Criterion 2.4.3 due to using dialogs or menus that are not adjacent to their trigger control in the sequential navigation order</a></li>
+      <li><a href="failures/F85">F85: 達成基準 2.4.3 の失敗例 － シーケンシャルなナビゲーション順序において、トリガーとなるコントロールに隣接していないダイアログ又はメニューを使用している</a></li>
       
-      <li><a href="failures/F86">F86: Failure of Success Criterion 4.1.2 due to not providing names for each part of a multi-part form field, such as a US telephone number</a></li>
+      <li><a href="failures/F86">F86: 達成基準 4.1.2 の失敗例 － アメリカの電話番号など、複数に分けられたテキストフィールドのそれぞれに対して、名前 (name) が提供されていない</a></li>
       
-      <li><a href="failures/F88">F88: Failure of Success Criterion 1.4.8 due to using text that is justified (aligned to both the left and the right margins)</a></li>
+      <li><a href="failures/F88">F88: 達成基準 1.4.8 の失敗例 － 両端揃え (左右両方のマージンを揃える) のテキストを使用している</a></li>
       
-      <li><a href="failures/F89">F89: Failure of Success Criteria 2.4.4, 2.4.9 and 4.1.2 due to not providing an accessible name for an image which is the only content in a link</a></li>
+      <li><a href="failures/F89">F89: 達成基準 2.4.4、達成基準 2.4.9、及び達成基準 4.1.2 の失敗例 － リンクで唯一のコンテンツである画像にアクセシブルな名前 (accessible name) が提供されていない</a></li>
       
-      <li><a href="failures/F90">F90: Failure of Success Criterion 1.3.1 for incorrectly associating table headers and content via the headers and id attributes</a></li>
+      <li><a href="failures/F90">F90: 達成基準 1.3.1 の失敗例 － headers 属性及び id 属性によってテーブルの見出しとコンテンツが不正確に関連付けられている</a></li>
       
-      <li><a href="failures/F91">F91: Failure of Success Criterion 1.3.1 for not correctly marking up table headers</a></li>
+      <li><a href="failures/F91">F91: 達成基準 1.3.1 の失敗例 － テーブルの見出しを正しくマークアップしていない</a></li>
       
-      <li><a href="failures/F92">F92: Failure of Success Criterion 1.3.1 due to the use of role presentation on content which conveys semantic information</a></li>
+      <li><a href="failures/F92">F92: 達成基準 1.3.1 の失敗例 － セマンティックな情報を伝えるコンテンツに presentation ロールを使用している</a></li>
       
-      <li><a href="failures/F93">F93: Failure of Success Criterion 1.4.2 for absence of a way to pause or stop an HTML5 media element that autoplays</a></li>
+      <li><a href="failures/F93">F93: 達成基準 1.4.2 の失敗例 － 自動再生する HTML5 のメディア要素を一時停止又は停止する方法がない</a></li>
       
-      <li><a href="failures/F94">F94: Failure of Success Criterion 1.4.4 due to incorrect use of viewport units to resize text</a></li>
+      <li><a href="failures/F94">F94: 達成基準 1.4.4 の失敗例 － テキストのサイズ変更のために誤ってビューポート単位を使用している</a></li>
       
-      <li><a href="failures/F95">F95: Failure of Success Criterion 1.4.13 due to content shown on hover not being hoverable</a></li>
+      <li><a href="failures/F95">F95: 達成基準 1.4.13 の失敗例 － ホバーによって表示されるコンテンツがホバーできない/a></li>
       
-      <li><a href="failures/F96">F96: Failure due to the accessible name not containing the visible label text</a></li>
+      <li><a href="failures/F96">F96: 失敗例 - アクセシブルな名前 (accessible name) が可視ラベルのテキストを含んでいない</a></li>
       
-      <li><a href="failures/F97">F97: Failure due to locking the orientation to landscape or portrait view</a></li>
+      <li><a href="failures/F97">F97: 失敗例 － 表示の向きを縦向き (portrait) 又は横向き (landscape) に固定している</a></li>
       
-      <li><a href="failures/F98">F98: Failure due to interactions being limited to touch-only on touchscreen devices</a></li>
+      <li><a href="failures/F98">F98: 失敗例 － タッチスクリーンデバイスにおいてインタラクションがタッチのみに限定されている</a></li>
       
-      <li><a href="failures/F99">F99: Failure of Success Criterion 2.1.4 due to implementing character key shortcuts that cannot be turned off or
-    remapped</a></li>
+      <li><a href="failures/F99">F99: 達成基準 2.1.4 の失敗例 － 停止又は再割り当て不可能な文字キーショートカットが実装されている</a></li>
       
-      <li><a href="failures/F100">F100: Failure of Success Criterion 1.3.4 due to showing a message asking to reorient device</a></li>
+      <li><a href="failures/F100">F100: 達成基準 1.3.4 の失敗例 － デバイスの向きを変更するように促すメッセージが表示される</a></li>
       
-      <li><a href="failures/F101">F101: Failure of Success Criterion 2.5.2 due to activating a control on the down-event</a></li>
+      <li><a href="failures/F101">F101: 達成基準 2.5.2 の失敗例 － ダウンイベントでコントロールを動作させる</a></li>
       
-      <li><a href="failures/F102">F102: Failure of Success Criterion 1.4.10 due to content disappearing and not being available when content has reflowed</a></li>
+      <li><a href="failures/F102">F102: 達成基準 1.4.10 の失敗例 － コンテンツがリフローしたとき、コンテンツが消えて利用できなくなる</a></li>
       
-      <li><a href="failures/F103">F103: Failure of Success Criterion 4.1.3 due to providing status messages that cannot be programmatically determined through role or properties</a></li>
+      <li><a href="failures/F103">F103: 達成基準 4.1.3 の失敗例 － 役割 (role) 又はプロパティを通してプログラムによる解釈が可能でないステータスメッセージを提供する</a></li>
       
-      <li><a href="failures/F104">F104: Failure of Success Criterion 1.4.12 due to clipped or overlapped content when text spacing is adjusted</a></li>
+      <li><a href="failures/F104">F104: 達成基準 1.4.12 の失敗例 － テキストの間隔を調整したときにコンテンツが切り取られたり重なったりする</a></li>
       
-      <li><a href="failures/F105">F105: Failure of Success Criterion 2.5.1 due to providing functionality via a path-based gesture without simple pointer alternative</a></li>
+      <li><a href="failures/F105">F105: 達成基準 2.5.1 の失敗例 － 単純なポインタによる代替なしに、軌跡ベースのジェスチャによる機能を提供している</a></li>
       
-      <li><a href="failures/F106">F106: Failure due to inability to deactivate motion actuation</a></li>
+      <li><a href="failures/F106">F106: 失敗例 － 動きによる起動を解除することができない</a></li>
       
-      <li><a href="failures/F107">F107: Failure of Success Criterion 1.3.5 due to incorrect autocomplete attribute values</a></li>
+      <li><a href="failures/F107">F107: 達成基準 1.3.5 の失敗例 － 誤った autocomplete 属性値</a></li>
       
       <li><a href="failures/F108">F108: 達成基準 2.5.7 ドラッグ動作の失敗例 ― ドラッグ動作を必要としないシングルポインタの手段を提供していない</a></li>
       
@@ -467,336 +437,325 @@
       <li><a href="failures/F112">F112: 達成基準 2.2.2 の失敗例 ― 停止するメカニズムなしに 5 秒よりも長く点滅するコンテンツを使用している</a></li>
       
     </ul>
-  <h2 id="general">一般的なテクニック<span class="permalink"><a href="#general" aria-label="Permalink for General Techniques" title="Permalink for General Techniques"><span>§</span></a></span></h2>
+  <h2 id="general">一般的なテクニック<span class="permalink"><a href="#general" aria-label="一般的なテクニックへのパーマリンク" title="一般的なテクニックへのパーマリンク"><span>§</span></a></span></h2>
 
     <ul class="toc-wcag-docs">
       
-      <li><a href="general/G1">G1: Adding a link at the top of each page that goes directly to the main content area</a></li>
+      <li><a href="general/G1">G1: メインコンテンツエリアへ直接移動するリンクを各ページの先頭に追加する</a></li>
       
-      <li><a href="general/G4">G4: Allowing the content to be paused and restarted from where it was paused</a></li>
+      <li><a href="general/G4">G4: コンテンツを一時停止させて、一時停止させたところから再開できるようにする</a></li>
       
-      <li><a href="general/G5">G5: Allowing users to complete an activity without any time limit</a></li>
+      <li><a href="general/G5">G5: 利用者が制限時間なしで操作を完了できるようにする</a></li>
       
-      <li><a href="general/G8">G8: Providing a movie with extended audio descriptions</a></li>
+      <li><a href="general/G8">G8: 拡張音声解説が付いたムービーを提供する</a></li>
       
-      <li><a href="general/G9">G9: Creating captions for live synchronized media</a></li>
+      <li><a href="general/G9">G9: ライブの同期したメディアに対してキャプションを作成する</a></li>
       
-      <li><a href="general/G10">G10: Creating components using a technology that supports the accessibility … notification of changes</a></li>
+      <li><a href="general/G10">G10: 名前 (name) 及び役割 (role) を取得し、利用者が設定可能なプロパティを直接設定可能にし、変化を通知するためにユーザエージェントが動作する、プラットフォームのアクセシビリティ API 機能をサポートするウェブコンテンツ技術を用いて、コンポーネントを作成する</a></li>
       
-      <li><a href="general/G11">G11: Creating content that blinks for less than 5 seconds</a></li>
+      <li><a href="general/G11">G11: 5 秒未満で点滅するコンテンツを制作する</a></li>
       
-      <li><a href="general/G13">G13: Describing what will happen before a change to a form control that causes a change of context to occur is made</a></li>
+      <li><a href="general/G13">G13: コンテキストの変化を引き起こすフォームコントロールへの変更が行われる前に、何が起こるのかを説明する</a></li>
       
-      <li><a href="general/G14">G14: Ensuring that information conveyed by color differences is also available in text</a></li>
+      <li><a href="general/G14">G14: 色の違いで伝えている情報をテキストでも入手可能にする</a></li>
       
-      <li><a href="general/G15">G15: Using a tool to ensure that content does not violate the general flash threshold or red flash threshold</a></li>
+      <li><a href="general/G15">G15: コンテンツが一般閃光閾値及び赤色閃光閾値を越えていないことを確認するためにツールを使用する</a></li>
       
-      <li><a href="general/G17">G17: Ensuring that a contrast ratio of at least 7:1 exists between text (and images of text)
-          and background behind the text</a></li>
+      <li><a href="general/G17">G17: テキスト (及び文字画像) とその背景の間に、少なくとも 7:1 のコントラスト比を確保する</a></li>
       
-      <li><a href="general/G18">G18: Ensuring that a contrast ratio of at least 4.5:1 exists between text (and images of text) 
-          and background behind the text</a></li>
+      <li><a href="general/G18">G18: テキスト (及び文字画像) とその背景の間に、少なくとも 4.5:1 のコントラスト比を確保する</a></li>
       
-      <li><a href="general/G19">G19: Ensuring that no component of the content flashes more than three times in any 1-second period</a></li>
+      <li><a href="general/G19">G19: どの 1 秒間においても、コンテンツに 3 回よりも多く閃光を放つコンポーネントがないことを確認する</a></li>
       
-      <li><a href="general/G21">G21: Ensuring that users are not trapped in content</a></li>
+      <li><a href="general/G21">G21: 利用者がコンテンツ内に閉じ込められないことを確認する</a></li>
       
-      <li><a href="general/G53">G53: Identifying the purpose of a link using link text combined with the text of the enclosing sentence</a></li>
+      <li><a href="general/G53">G53: リンクテキストとそれが含まれている文中のテキストとを組み合わせて、リンクの目的を特定する</a></li>
       
-      <li><a href="general/G54">G54: Including a sign language interpreter in the video stream</a></li>
+      <li><a href="general/G54">G54: 映像ストリームに手話通訳を含める</a></li>
       
-      <li><a href="general/G55">G55: Linking to definitions</a></li>
+      <li><a href="general/G55">G55: 定義にリンクする</a></li>
       
-      <li><a href="general/G56">G56: Mixing audio files so that non-speech sounds are at least 20 decibels
-          lower than the speech audio content</a></li>
+      <li><a href="general/G56">G56: 非発話音が発話音声コンテンツより少なくとも 20 デシベル低くなるように、音声ファイルを編集する</a></li>
       
-      <li><a href="general/G57">G57: Ordering the content in a meaningful sequence</a></li>
+      <li><a href="general/G57">G57: コンテンツを意味をなすシーケンスで並べる</a></li>
       
-      <li><a href="general/G58">G58: Placing a link to the alternative for time-based media immediately next to the non-text content</a></li>
+      <li><a href="general/G58">G58: 非テキストコンテンツの直後に、時間ベースのメディアの代替へのリンクを配置する</a></li>
       
-      <li><a href="general/G59">G59: Placing the interactive elements in an order that follows sequences and relationships within the content</a></li>
+      <li><a href="general/G59">G59: コンテンツ内のシーケンスと関連性に応じた順序でインタラクティブ要素を配置する</a></li>
       
-      <li><a href="general/G60">G60: Playing a sound that turns off automatically within three seconds</a></li>
+      <li><a href="general/G60">G60: 音声の再生を 3 秒以内に自動的に停止する</a></li>
       
-      <li><a href="general/G61">G61: Presenting repeated components in the same relative order each time they
-          appear</a></li>
+      <li><a href="general/G61">G61: 毎回同じ相対的順序で繰り返されるコンポーネントを提示する</a></li>
       
-      <li><a href="general/G62">G62: Providing a glossary</a></li>
+      <li><a href="general/G62">G62: 用語集を提供する</a></li>
       
-      <li><a href="general/G63">G63: Providing a site map</a></li>
+      <li><a href="general/G63">G63: サイトマップを提供する</a></li>
       
-      <li><a href="general/G64">G64: Providing a Table of Contents</a></li>
+      <li><a href="general/G64">G64: 目次を提供する</a></li>
       
-      <li><a href="general/G65">G65: Providing a breadcrumb trail</a></li>
+      <li><a href="general/G65">G65: パンくずリストを提供する</a></li>
       
-      <li><a href="general/G68">G68: Providing a short text alternative that describes the purpose of live
-          audio-only and live video-only content</a></li>
+      <li><a href="general/G68">G68: ライブの音声だけのコンテンツ及びライブの映像だけのコンテンツの目的を説明するために、短いテキストによる代替を提供する</a></li>
       
-      <li><a href="general/G69">G69: Providing an alternative for time based media</a></li>
+      <li><a href="general/G69">G69: 時間ベースのメディアに対する代替コンテンツを提供する</a></li>
       
-      <li><a href="general/G70">G70: Providing a function to search an online dictionary</a></li>
+      <li><a href="general/G70">G70: オンライン辞書を検索する機能を提供する</a></li>
       
-      <li><a href="general/G71">G71: Providing a help link on every web page</a></li>
+      <li><a href="general/G71">G71: 全てのウェブページにヘルプへのリンクを提供する</a></li>
       
-      <li><a href="general/G73">G73: Providing a long description in another location with a link to it that
-          is immediately adjacent to the non-text content</a></li>
+      <li><a href="general/G73">G73: 非テキストコンテンツのすぐ隣に別の場所へのリンクを置き、その別の場所で長い説明を提供する</a></li>
       
-      <li><a href="general/G74">G74: Providing a long description in text near the non-text content, with a
-          reference to the location of the long description in the short description</a></li>
+      <li><a href="general/G74">G74: 短い説明の中で長い説明のある場所を示して、非テキストコンテンツの近くにあるテキストで長い説明を提供する</a></li>
       
-      <li><a href="general/G75">G75: Providing a mechanism to postpone any updating of content</a></li>
+      <li><a href="general/G75">G75: コンテンツの更新を延期するメカニズムを提供する</a></li>
       
-      <li><a href="general/G76">G76: Providing a mechanism to request an update of the content instead of updating automatically</a></li>
+      <li><a href="general/G76">G76: 自動的に更新する代わりに、利用者がコンテンツの更新を要求するメカニズムを提供する</a></li>
       
-      <li><a href="general/G78">G78: Providing a second, user-selectable, audio track that includes audio descriptions</a></li>
+      <li><a href="general/G78">G78: 音声解説を含んだ、利用者が選択可能な副音声トラックを提供する</a></li>
       
-      <li><a href="general/G79">G79: Providing a spoken version of the text</a></li>
+      <li><a href="general/G79">G79: テキストの音声バージョンを提供する</a></li>
       
-      <li><a href="general/G80">G80: Providing a submit button to initiate a change of context</a></li>
+      <li><a href="general/G80">G80: コンテキストの変化を開始する送信ボタンを提供する</a></li>
       
-      <li><a href="general/G81">G81: Providing a synchronized video of the sign language interpreter that can
-          be displayed in a different viewport or overlaid on the image by the player</a></li>
+      <li><a href="general/G81">G81: プレーヤーによって別のビューポートに表示する、又は画像上に重ねることのできる、手話通訳の同期した映像を提供する</a></li>
       
-      <li><a href="general/G82">G82: Providing a text alternative that identifies the purpose of the non-text content</a></li>
+      <li><a href="general/G82">G82: 非テキストコンテンツの目的を特定するテキストによる代替を提供する</a></li>
       
-      <li><a href="general/G83">G83: Providing text descriptions to identify required fields that were not completed</a></li>
+      <li><a href="general/G83">G83: 入力が完了していない必須項目を特定するために、テキストの説明を提供する</a></li>
       
-      <li><a href="general/G84">G84: Providing a text description when the user provides information that is not in the list of allowed values</a></li>
+      <li><a href="general/G84">G84: 利用者が許可された値のリストにない情報を与えた場合に、テキストの説明を提供する</a></li>
       
-      <li><a href="general/G85">G85: Providing a text description when user input falls outside the required format or values</a></li>
+      <li><a href="general/G85">G85: 利用者の入力が要求されたフォーマット又は値の範囲外の場合に、テキストの説明を提供する</a></li>
       
-      <li><a href="general/G86">G86: Providing a text summary that can be understood by people with lower secondary education level reading ability</a></li>
+      <li><a href="general/G86">G86: 前期中等教育レベルの読解力をもつ人が理解できるテキストの要約を提供する</a></li>
       
-      <li><a href="general/G87">G87: Providing closed captions</a></li>
+      <li><a href="general/G87">G87: クローズドキャプションを提供する</a></li>
       
-      <li><a href="general/G88">G88: Providing descriptive titles for web pages</a></li>
+      <li><a href="general/G88">G88: ウェブページに説明的なタイトルを提供する</a></li>
       
-      <li><a href="general/G89">G89: Providing expected data format and example</a></li>
+      <li><a href="general/G89">G89: 期待されるデータ書式及び入力例を提供する</a></li>
       
-      <li><a href="general/G90">G90: Providing keyboard-triggered event handlers</a></li>
+      <li><a href="general/G90">G90: キーボードがトリガーとなるイベントハンドラを提供する</a></li>
       
-      <li><a href="general/G91">G91: Providing link text that describes the purpose of a link</a></li>
+      <li><a href="general/G91">G91 : リンクの目的を説明したリンクテキストを提供する</a></li>
       
-      <li><a href="general/G92">G92: Providing long description for non-text content that serves the same
-          purpose and presents the same information</a></li>
+      <li><a href="general/G92">G92: 非テキストコンテンツに対して、それと同じ目的を果たし、かつ同じ情報を示す長い説明を提供する</a></li>
       
-      <li><a href="general/G93">G93: Providing open (always visible) captions</a></li>
+      <li><a href="general/G93">G93: オープン (常に見える) キャプションを提供する</a></li>
       
-      <li><a href="general/G94">G94: Providing short text alternative for non-text content that serves the same purpose and presents the same information as the non-text content</a></li>
+      <li><a href="general/G94">G94: 非テキストコンテンツに対して、それと同じ目的を果たし、かつ同じ情報を示す、短いテキストによる代替を提供する</a></li>
       
-      <li><a href="general/G95">G95: Providing short text alternatives that provide a brief description of
-          the non-text content</a></li>
+      <li><a href="general/G95">G95: 非テキストコンテンツの簡単な説明を提供する、短いテキストによる代替を提供する</a></li>
       
-      <li><a href="general/G96">G96: Providing textual identification of items that otherwise rely only on sensory information to be understood</a></li>
+      <li><a href="general/G96">G96: 理解するために感覚的な情報のみに依存するような項目に対して、テキストによる識別を別の方法で提供する</a></li>
       
-      <li><a href="general/G97">G97: Providing the first use of an abbreviation immediately before or after the expanded form</a></li>
+      <li><a href="general/G97">G97: 略語の初出時、その直前又は直後に元の語を提供する</a></li>
       
-      <li><a href="general/G98">G98: Providing the ability for the user to review and correct answers before submitting</a></li>
+      <li><a href="general/G98">G98: 送信する前に、利用者が回答を確認及び修正できるようにする</a></li>
       
-      <li><a href="general/G99">G99: Providing the ability to recover deleted information</a></li>
+      <li><a href="general/G99">G99: 削除した情報を復元する機能を提供する</a></li>
       
-      <li><a href="general/G100">G100: Providing a short text alternative which is the accepted name or a descriptive name of the non-text content</a></li>
+      <li><a href="general/G100">G100: 非テキストコンテンツの一般に認められた名前 (name) 又は説明的な名前となる短いテキストによる代替を提供する</a></li>
       
-      <li><a href="general/G101">G101: Providing the definition of a word or phrase used in an unusual or restricted way</a></li>
+      <li><a href="general/G101">G101: 一般的ではない、又は限定された用法で用いられている単語又は語句の定義を提供する</a></li>
       
-      <li><a href="general/G102">G102: Providing the expansion or explanation of an abbreviation</a></li>
+      <li><a href="general/G102">G102: 略語の元の語又は説明を提供する</a></li>
       
-      <li><a href="general/G103">G103: Providing visual illustrations, pictures, and symbols to help explain ideas, events, and processes</a></li>
+      <li><a href="general/G103">G103: アイデア、イベント及びプロセスを説明するのに役立つ、視覚的なイラスト、写真及びシンボルを提供する</a></li>
       
-      <li><a href="general/G105">G105: Saving data so that it can be used after a user re-authenticates</a></li>
+      <li><a href="general/G105">G105: 利用者が再認証した後に利用できるようにデータを保存する</a></li>
       
-      <li><a href="general/G107">G107: Using "activate" rather than "focus" as a trigger for changes of context</a></li>
+      <li><a href="general/G107">G107: コンテキストの変化に対するトリガーとして、"focus" ではなく、"activate" を使用する</a></li>
       
-      <li><a href="general/G108">G108: Using markup features to expose the name and role, allow user-settable properties to be directly set, and provide notification of changes</a></li>
+      <li><a href="general/G108">G108: 名前 (name) 及び役割 (role) を公開し、利用者が設定可能なプロパティを直接設定可能にして、変化の通知を提供するために、マークアップを用いる</a></li>
       
-      <li><a href="general/G110">G110: Using an instant client-side redirect</a></li>
+      <li><a href="general/G110">G110: クライアントサイドの即時リダイレクトを使用する</a></li>
       
-      <li><a href="general/G111">G111: Using color and pattern</a></li>
+      <li><a href="general/G111">G111: 色とパターンを併用する</a></li>
       
-      <li><a href="general/G112">G112: Using inline definitions</a></li>
+      <li><a href="general/G112">G112: インラインの定義を使用する</a></li>
       
-      <li><a href="general/G115">G115: Using semantic elements to mark up structure</a></li>
+      <li><a href="general/G115">G115: 構造をマークアップするために、セマンティックな要素を使用する</a></li>
       
-      <li><a href="general/G117">G117: Using text to convey information that is conveyed by variations in presentation of text</a></li>
+      <li><a href="general/G117">G117: テキストの提示のバリエーションによって伝えている情報を伝達するために、テキストを使用する</a></li>
       
-      <li><a href="general/G120">G120: Providing the pronunciation immediately following the word</a></li>
+      <li><a href="general/G120">G120: 単語の直後に発音 (読み) を提供する</a></li>
       
-      <li><a href="general/G121">G121: Linking to pronunciations</a></li>
+      <li><a href="general/G121">G121: 発音 (読み) にリンクする</a></li>
       
-      <li><a href="general/G123">G123: Adding a link at the beginning of a block of repeated content to go to the end of the block</a></li>
+      <li><a href="general/G123">G123: 繰り返しているコンテンツのブロックの先頭に、そのブロックの末尾へのリンクを追加する</a></li>
       
-      <li><a href="general/G124">G124: Adding links at the top of the page to each area of the content</a></li>
+      <li><a href="general/G124">G124: ページの先頭に、コンテンツの各エリアへのリンクを追加する</a></li>
       
-      <li><a href="general/G125">G125: Providing links to navigate to related web pages</a></li>
+      <li><a href="general/G125">G125: 関連するウェブページへナビゲートするリンクを提供する</a></li>
       
-      <li><a href="general/G126">G126: Providing a list of links to all other web pages</a></li>
+      <li><a href="general/G126">G126: 他の全てのウェブページへのリンク一覧を提供する</a></li>
       
-      <li><a href="general/G127">G127: Identifying a web page's relationship to a larger collection of web pages</a></li>
+      <li><a href="general/G127">G127: あるウェブページと、より大きな一連のウェブページとの関係性を特定する</a></li>
       
-      <li><a href="general/G128">G128: Indicating current location within navigation bars</a></li>
+      <li><a href="general/G128">G128: ナビゲーションバー内で現在位置を示す</a></li>
       
-      <li><a href="general/G130">G130: Providing descriptive headings</a></li>
+      <li><a href="general/G130">G130: 説明的な見出しをつける</a></li>
       
-      <li><a href="general/G131">G131: Providing descriptive labels</a></li>
+      <li><a href="general/G131">G131: 説明的なラベルを提供する</a></li>
       
-      <li><a href="general/G133">G133: Providing a checkbox on the first page of a multipart form that allows users to ask for longer session time limit or no session time limit</a></li>
+      <li><a href="general/G133">G133: 複数部分で構成されるフォームの最初のページに、利用者がセッションの制限時間を延長又は解除を要求できるチェックボックスを提供する</a></li>
       
-      <li><a href="general/G135">G135: Using the accessibility API features of a technology to expose names and … notification of changes</a></li>
+      <li><a href="general/G135">G135: 名前 (name) 及び役割を公開し、利用者が設定可能なプロパティを直接設定できるようにし、変更の通知を提供するためにウェブコンテンツ技術のアクセシビリティ API 機能を使用する</a></li>
       
-      <li><a href="general/G136">G136: Providing a link at the beginning of a nonconforming web page that points to a conforming alternate version</a></li>
+      <li><a href="general/G136">G136: 不適合なウェブページの先頭に、適合している代替版を指すリンクを提供する</a></li>
       
-      <li><a href="general/G138">G138: Using semantic markup whenever color cues are used</a></li>
+      <li><a href="general/G138">G138: 色の手がかりを用いるときは必ず、セマンティックなマークアップを使用する</a></li>
       
-      <li><a href="general/G139">G139: Creating a mechanism that allows users to jump to errors</a></li>
+      <li><a href="general/G139">G139: 利用者がエラー箇所に移動できるメカニズムを作成する</a></li>
       
-      <li><a href="general/G140">G140: Separating information and structure from presentation to enable different presentations</a></li>
+      <li><a href="general/G140">G140: 異なる提示を可能にするために、情報と構造を表現から分離する</a></li>
       
-      <li><a href="general/G141">G141: Organizing a page using headings</a></li>
+      <li><a href="general/G141">G141: 見出しを用いてウェブページを構造化する</a></li>
       
-      <li><a href="general/G142">G142: Using a technology that has commonly-available user agents that support zoom</a></li>
+      <li><a href="general/G142">G142: ズーム機能をサポートする一般に入手可能なユーザエージェントのあるウェブコンテンツ技術を使用する</a></li>
       
-      <li><a href="general/G143">G143: Providing a text alternative that describes the purpose of the CAPTCHA</a></li>
+      <li><a href="general/G143">G143: CAPTCHA の目的を説明するために、テキストによる代替を提供する</a></li>
       
-      <li><a href="general/G144">G144: Ensuring that the Web Page contains another CAPTCHA serving the same purpose using a different modality</a></li>
+      <li><a href="general/G144">G144: 異なるモダリティを用いて同じ目的を果たす、もう一つの CAPTCHA がウェブページに含まれていることを確認する</a></li>
       
-      <li><a href="general/G145">G145: Ensuring that a contrast ratio of at least 3:1 exists between text (and images of text) 
-          and background behind the text</a></li>
+      <li><a href="general/G145">G145: テキスト (及び文字画像) とその背景の間に、少なくとも 3:1 のコントラスト比を確保する</a></li>
       
-      <li><a href="general/G146">G146: Using liquid layout</a></li>
+      <li><a href="general/G146">G146: リキッドレイアウトを使用する</a></li>
       
-      <li><a href="general/G148">G148: Not specifying background color, not specifying text color, and not using technology features that change those defaults</a></li>
+      <li><a href="general/G148">G148: 背景色及び文字色を指定せず、その初期設定を変更するウェブコンテンツ技術の機能を使用しない</a></li>
       
-      <li><a href="general/G149">G149: Using user interface components that are highlighted by the user agent when they receive focus</a></li>
+      <li><a href="general/G149">G149: フォーカスを受け取るときに、ユーザエージェントによって強調されるユーザインタフェース コンポーネントを使用する</a></li>
       
-      <li><a href="general/G150">G150: Providing text based alternatives for live audio-only content</a></li>
+      <li><a href="general/G150">G150: ライブの音声だけのコンテンツに対して、テキストベースの代替コンテンツを提供する</a></li>
       
-      <li><a href="general/G151">G151: Providing a link to a text transcript of a prepared statement or script if the script is followed</a></li>
+      <li><a href="general/G151">G151: 台本に従う場合に、準備された声明又は台本のテキストトランスクリプトへのリンクを提供する</a></li>
       
-      <li><a href="general/G152">G152: Setting animated gif images to stop blinking after n cycles (within 5 seconds)</a></li>
+      <li><a href="general/G152">G152: (5 秒以内の) 数回のループ後に点滅を停止するように、アニメーション GIF を設定する</a></li>
       
-      <li><a href="general/G153">G153: Making the text easier to read</a></li>
+      <li><a href="general/G153">G153: テキストを読みやすくする</a></li>
       
-      <li><a href="general/G155">G155: Providing a checkbox in addition to a submit button</a></li>
+      <li><a href="general/G155">G155: 送信ボタンに加えてチェックボックスを提供する</a></li>
       
-      <li><a href="general/G156">G156: Using a technology that has commonly-available user agents that can change the foreground and background of blocks of text</a></li>
+      <li><a href="general/G156">G156: テキストのブロックの前景及び背景を変更できる、一般に入手可能なユーザエージェントが備えるウェブコンテンツ技術を使用する</a></li>
       
-      <li><a href="general/G157">G157: Incorporating a live audio captioning service into a web page</a></li>
+      <li><a href="general/G157">G157: ライブの音声キャプションサービスをウェブページに組み込む</a></li>
       
-      <li><a href="general/G158">G158: Providing an alternative for time-based media for audio-only content</a></li>
+      <li><a href="general/G158">G158: 音声だけの時間ベースのメディアに対する代替コンテンツを提供する</a></li>
       
-      <li><a href="general/G159">G159: Providing an alternative for time-based media for video-only content</a></li>
+      <li><a href="general/G159">G159: 映像だけの時間ベースのメディアに対する代替コンテンツを提供する</a></li>
       
-      <li><a href="general/G160">G160: Providing sign language versions of information, ideas, and processes that must be understood in order to use the content</a></li>
+      <li><a href="general/G160">G160: コンテンツを利用するために理解が不可欠な情報、アイデア及びプロセスの手話バージョンを提供する</a></li>
       
-      <li><a href="general/G161">G161: Providing a search function to help users find content</a></li>
+      <li><a href="general/G161">G161: 利用者がコンテンツを見つけるのを手助けするために検索機能を提供する</a></li>
       
-      <li><a href="general/G162">G162: Positioning labels to maximize predictability of relationships</a></li>
+      <li><a href="general/G162">G162: 関係性を最大限に予測できるようにするためにラベルを配置する</a></li>
       
-      <li><a href="general/G163">G163: Using standard diacritical marks that can be turned off</a></li>
+      <li><a href="general/G163">G163: オフにすることが可能な標準的な発音区別符号を使用する</a></li>
       
-      <li><a href="general/G164">G164: Providing a stated time within which an online request (or transaction) may be amended or canceled by the user after making the request</a></li>
+      <li><a href="general/G164">G164: オンラインリクエスト後に、利用者がそのリクエスト (又はトランザクション) を修正又はキャンセルできる一定の時間を提供する</a></li>
       
-      <li><a href="general/G165">G165: Using the default focus indicator for the platform so that high visibility default focus indicators will carry over</a></li>
+      <li><a href="general/G165">G165: プラットフォームのデフォルトフォーカスインジケータを使用することによって、視認性の高いデフォルトフォーカスインジケータを引き継げるようにする</a></li>
       
-      <li><a href="general/G166">G166: Providing audio that describes the important video content and describing it as such</a></li>
+      <li><a href="general/G166">G166: 重要な映像コンテンツを説明する音声を提供する</a></li>
       
-      <li><a href="general/G167">G167: Using an adjacent button to label the purpose of a field</a></li>
+      <li><a href="general/G167">G167: テキストフィールドの目的をラベル付けするために隣接するボタンを用いる</a></li>
       
-      <li><a href="general/G168">G168: Requesting confirmation to continue with selected action</a></li>
+      <li><a href="general/G168">G168: 選択されたアクションを続行するために確認を求める</a></li>
       
-      <li><a href="general/G169">G169: Aligning text on only one side</a></li>
+      <li><a href="general/G169">G169: テキストを左寄せ又は右寄せにする</a></li>
       
-      <li><a href="general/G170">G170: Providing a control near the beginning of the web page that turns off sounds that play automatically</a></li>
+      <li><a href="general/G170">G170: 自動的に再生される音声を停止するコントロールを、ウェブページの先頭付近で提供する</a></li>
       
-      <li><a href="general/G171">G171: Playing sounds only on user request</a></li>
+      <li><a href="general/G171">G171: 利用者の要求に応じてのみ、音声を再生する</a></li>
       
-      <li><a href="general/G172">G172: Providing a mechanism to remove full justification of text</a></li>
+      <li><a href="general/G172">G172: テキストの両端揃えを解除するためのメカニズムを提供する</a></li>
       
-      <li><a href="general/G173">G173: Providing a version of a movie with audio descriptions</a></li>
+      <li><a href="general/G173">G173: 映像の音声解説付きバージョンを提供する</a></li>
       
-      <li><a href="general/G174">G174: Providing a control with a sufficient contrast ratio that allows users to switch to a presentation that uses sufficient contrast</a></li>
+      <li><a href="general/G174">G174: 利用者が十分なコントラストのある提示に切り替えられるように、十分なコントラスト比のあるコントロールを提供する</a></li>
       
-      <li><a href="general/G175">G175: Providing a multi color selection tool on the page for foreground and background colors</a></li>
+      <li><a href="general/G175">G175: 背景色及び前景色のための複数色選択ツールをページ上で提供する</a></li>
       
-      <li><a href="general/G176">G176: Keeping the flashing area small enough</a></li>
+      <li><a href="general/G176">G176: 閃光を放つ領域を十分に小さくする</a></li>
       
-      <li><a href="general/G177">G177: Providing suggested correction text</a></li>
+      <li><a href="general/G177">G177: テキストの修正候補を提示する</a></li>
       
-      <li><a href="general/G178">G178: Providing controls on the web page that allow users to incrementally change the size of all text on the page up to 200 percent</a></li>
+      <li><a href="general/G178">G178: 利用者がウェブページ上のすべてのテキストを 200％まで徐々に変更できるコントロールをウェブページ上で提供する</a></li>
       
-      <li><a href="general/G179">G179: Ensuring that there is no loss of content or functionality when the text resizes and text containers do not change their width</a></li>
+      <li><a href="general/G179">G179: 文字サイズを変更し、かつテキストコンテナの幅を変更しないときに、コンテンツ又は機能が損なわれないようにする</a></li>
       
-      <li><a href="general/G180">G180: Providing the user with a means to set the time limit to 10 times the default time limit</a></li>
+      <li><a href="general/G180">G180: 利用者がデフォルトの制限時間を 10 倍に設定できる手段を提供する</a></li>
       
-      <li><a href="general/G181">G181: Encoding user data as hidden or encrypted data in a re-authorization page</a></li>
+      <li><a href="general/G181">G181: 利用者のデータを、再認証したページで非表示データ又は暗号化されたデータとしてエンコーディングする</a></li>
       
-      <li><a href="general/G182">G182: Ensuring that additional visual cues are available when text color differences are used to convey information</a></li>
+      <li><a href="general/G182">G182: 文字色の違いが情報を伝えるために使用される場合に、利用可能な追加の視覚的な手がかりを確保する</a></li>
       
-      <li><a href="general/G183">G183: Using a contrast ratio of 3:1 with surrounding text and providing additional visual cues on hover for links or controls where color alone is used to identify them</a></li>
+      <li><a href="general/G183">G183: 色が単独でリンク又はコントロールを特定する場所で、周囲のテキストと一緒に 3:1 のコントラスト比を使用し、ホバー時に追加の視覚的な手がかりを提供する</a></li>
       
-      <li><a href="general/G184">G184: Providing text instructions at the beginning of a form or set of fields that describes the necessary input</a></li>
+      <li><a href="general/G184">G184: フォーム又はテキストフィールドの一式の先頭に、必要な入力内容を説明するテキストの指示を提供する</a></li>
       
-      <li><a href="general/G185">G185: Linking to all of the pages on the site from the home page</a></li>
+      <li><a href="general/G185">G185: ホームページからサイト上の全てのウェブページにリンクする</a></li>
       
-      <li><a href="general/G186">G186: Using a control in the web page that stops moving, blinking, or auto-updating content</a></li>
+      <li><a href="general/G186">G186: 動きのあるコンテンツ、点滅するコンテンツ、又は自動更新するコンテンツを停止させるコントロールを使用する</a></li>
       
-      <li><a href="general/G188">G188: Providing a button on the page to increase line spaces and paragraph spaces</a></li>
+      <li><a href="general/G188">G188: 行間及び段落の間隔を広げるボタンをウェブページ上に提供する</a></li>
       
-      <li><a href="general/G189">G189: Providing a control near the beginning of the web page that changes the link text</a></li>
+      <li><a href="general/G189">G189: ウェブページの先頭近くに、リンクテキストを変更するコントロールを提供する</a></li>
       
-      <li><a href="general/G190">G190: Providing a link adjacent to or associated with a non-conforming object that links to a conforming alternate version</a></li>
+      <li><a href="general/G190">G190: 適合している代替版へのリンクを、不適合のオブジェクトに隣接して、又は関連付けて提供する</a></li>
       
-      <li><a href="general/G191">G191: Providing a link, button, or other mechanism that reloads the page without any blinking content</a></li>
+      <li><a href="general/G191">G191: 点滅するコンテンツのないページを再読み込みするリンク、ボタン、又はその他のメカニズムを提供する</a></li>
       
-      <li><a href="general/G193">G193: Providing help by an assistant in the web page</a></li>
+      <li><a href="general/G193">G193: ウェブページでアシスタントによるヘルプを提供する</a></li>
       
-      <li><a href="general/G194">G194: Providing spell checking and suggestions for text input</a></li>
+      <li><a href="general/G194">G194: テキスト入力に対するスペルチェック及び修正候補を提供する</a></li>
       
-      <li><a href="general/G195">G195: Using an author-supplied, visible focus indicator</a></li>
+      <li><a href="general/G195">G195: コンテンツ制作者が提供する視認性に優れたフォーカスインジケータを使用する</a></li>
       
-      <li><a href="general/G196">G196: Using a text alternative on one item within a group of images that describes all items in the group</a></li>
+      <li><a href="general/G196">G196: 画像のグループにある一つの画像に、そのグループの全ての画像を説明するテキストによる代替を提供する</a></li>
       
-      <li><a href="general/G197">G197: Using labels, names, and text alternatives consistently for content that has the same functionality</a></li>
+      <li><a href="general/G197">G197: 同じ機能を有するコンテンツに対して、一貫したラベル、名前 (name) 及びテキストによる代替を使用する</a></li>
       
-      <li><a href="general/G198">G198: Providing a way for the user to turn the time limit off</a></li>
+      <li><a href="general/G198">G198: 利用者が制限時間を解除するための手段を提供する</a></li>
       
-      <li><a href="general/G199">G199: Providing success feedback when data is submitted successfully</a></li>
+      <li><a href="general/G199">G199: データが正常に送信されたときに、フィードバックを提供する</a></li>
       
-      <li><a href="general/G200">G200: Opening new windows and tabs from a link only when necessary</a></li>
+      <li><a href="general/G200">G200: 必要なときにだけリンク先を新しいウィンドウ及びタブで開く</a></li>
       
-      <li><a href="general/G201">G201: Giving users advanced warning when opening a new window</a></li>
+      <li><a href="general/G201">G201: 新しいウィンドウを開くときに、利用者へ事前に知らせる</a></li>
       
-      <li><a href="general/G202">G202: Ensuring keyboard control for all functionality</a></li>
+      <li><a href="general/G202">G202: 全ての機能に対してキーボード制御を確保する</a></li>
       
-      <li><a href="general/G203">G203: Using a static text alternative to describe a talking head video</a></li>
+      <li><a href="general/G203">G203: 話者が話すだけの映像を説明するために、静的なテキストによる代替を使用する</a></li>
       
-      <li><a href="general/G204">G204: Not interfering with the user agent's reflow of text as the viewing window is narrowed</a></li>
+      <li><a href="general/G204">G204: 閲覧画面の幅を狭めたときに、ユーザエージェントによるテキストのリフローを妨げない</a></li>
       
-      <li><a href="general/G205">G205: Including a text cue for colored form control labels</a></li>
+      <li><a href="general/G205">G205: 色のついたフォームコントロールのラベルに対して、テキストによる手がかりを含める</a></li>
       
-      <li><a href="general/G206">G206: Providing options within the content to switch to a layout that does not require the user to scroll horizontally to read a line of text</a></li>
+      <li><a href="general/G206">G206: 利用者が横スクロールをしなくてもテキストの行を読めるようにするような、レイアウトを切り替えるオプションをコンテンツの中で提供する</a></li>
       
-      <li><a href="general/G207">G207: Ensuring that a contrast ratio of 3:1 is provided for icons</a></li>
+      <li><a href="general/G207">G207: アイコンに対して 3:1 のコントラスト比を確保する</a></li>
       
-      <li><a href="general/G208">G208: Including the text of the visible label as part of the accessible name</a></li>
+      <li><a href="general/G208">G208: アクセシブルな名前 (accessible name) の一部として可視ラベルのテキストを含める</a></li>
       
-      <li><a href="general/G209">G209: Provide sufficient contrast at the boundaries between adjoining colors</a></li>
+      <li><a href="general/G209">G209: 隣り合う色の境界に十分なコントラストを提供する</a></li>
       
-      <li><a href="general/G210">G210: Ensuring that drag-and-drop actions can be cancelled</a></li>
+      <li><a href="general/G210">G210: ドラッグ＆ドロップ操作をキャンセルできるようにする</a></li>
       
-      <li><a href="general/G211">G211: Matching the accessible name to the visible label</a></li>
+      <li><a href="general/G211">G211: アクセシブルな名前 (accessible name) を視覚的なラベルと一致させる</a></li>
       
-      <li><a href="general/G212">G212: Using native controls to ensure  functionality is triggered on the up-event.</a></li>
+      <li><a href="general/G212">G212: ネイティブコントロールを使用して、アップイベントで機能がトリガーされるようにする</a></li>
       
-      <li><a href="general/G213">G213: Provide conventional controls and an application setting for motion activated input</a></li>
+      <li><a href="general/G213">G213: 動きで作動させる入力のために、従来のコントロール及びアプリケーション設定を提供する</a></li>
       
-      <li><a href="general/G214">G214: Using a control to allow access to content in different orientations which is otherwise restricted</a></li>
+      <li><a href="general/G214">G214: 別の方法で制限されている、異なる向きのコンテンツへのアクセスを許可するコントロールを使用する</a></li>
       
-      <li><a href="general/G215">G215: Providing controls to achieve the same result as path based or multipoint gestures</a></li>
+      <li><a href="general/G215">G215: 軌跡ベース又はマルチポイントのジェスチャと同等の結果を得られるコントロールを提供する</a></li>
       
-      <li><a href="general/G216">G216: Providing single point activation for a control slider</a></li>
+      <li><a href="general/G216">G216: コントロールスライダーのためにアクティブにするシングルポイントを提供する</a></li>
       
-      <li><a href="general/G217">G217: Providing a mechanism to allow users to remap or turn off character key shortcuts</a></li>
+      <li><a href="general/G217">G217: 利用者が文字キーによるショートカットを再割り当て又は無効にできるメカニズムを提供する</a></li>
       
       <li><a href="general/G218">G218: 電子メールリンクによる認証</a></li>
       
@@ -813,7 +772,7 @@
       <li><a href="general/G225">G225: 垂直にスクロールするページで 320 CSS ピクセルの幅に収まるように設計されている、水平にスクロールするセクションパネル</a></li>
       
     </ul>
-  <h2 id="html">HTML のテクニック<span class="permalink"><a href="#html" aria-label="Permalink for HTML Techniques" title="Permalink for HTML Techniques"><span>§</span></a></span></h2>
+  <h2 id="html">HTML のテクニック<span class="permalink"><a href="#html" aria-label="HTML のテクニックへのパーマリンク" title="HTML のテクニックへのパーマリンク"><span>§</span></a></span></h2>
 
     <ul class="toc-wcag-docs">
       
@@ -923,104 +882,102 @@
       <li><a href="html/H102">H102: HTML の dialog 要素を用いてモーダルダイアログを作成する</a></li>
       
     </ul>
-  <h2 id="pdf">PDF Techniques<span class="permalink"><a href="#pdf" aria-label="Permalink for PDF Techniques" title="Permalink for PDF Techniques"><span>§</span></a></span></h2>
+  <h2 id="pdf">PDF のテクニック<span class="permalink"><a href="#pdf" aria-label="PDF のテクニックへのパーマリンク" title="PDF のテクニックへのパーマリンク"><span>§</span></a></span></h2>
 
     <ul class="toc-wcag-docs">
       
-      <li><a href="pdf/PDF1">PDF1: Applying text alternatives to images with the Alt entry in PDF documents</a></li>
+      <li><a href="pdf/PDF1">PDF1: PDF 文書の Alt エントリによって画像にテキストによる代替を適用する</a></li>
       
-      <li><a href="pdf/PDF2">PDF2: Creating bookmarks in PDF documents</a></li>
+      <li><a href="pdf/PDF2">PDF2: PDF 文書内でしおりを作成する</a></li>
       
-      <li><a href="pdf/PDF3">PDF3: Ensuring correct tab and reading order in PDF documents</a></li>
+      <li><a href="pdf/PDF3">PDF3: PDF 文書で正しいタブ順序と読み上げ順序を確保する</a></li>
       
-      <li><a href="pdf/PDF4">PDF4: Hiding decorative images with the Artifact tag in PDF documents</a></li>
+      <li><a href="pdf/PDF4">PDF4: PDF 文書の Artifact タグによって装飾的な画像を隠す</a></li>
       
-      <li><a href="pdf/PDF5">PDF5: Indicating required form controls in PDF forms</a></li>
+      <li><a href="pdf/PDF5">PDF5: PDF フォームで必須項目のフォームコントロールを示す</a></li>
       
-      <li><a href="pdf/PDF6">PDF6: Using table elements for table markup in PDF Documents</a></li>
+      <li><a href="pdf/PDF6">PDF6: PDF 文書でテーブルのマークアップにテーブル要素を使用する</a></li>
       
-      <li><a href="pdf/PDF7">PDF7: Performing OCR on a scanned PDF document to provide actual text</a></li>
+      <li><a href="pdf/PDF7">PDF7: スキャンされた PDF 文書で OCR を実行し、実際のテキストを提供する</a></li>
       
-      <li><a href="pdf/PDF8">PDF8: Providing definitions for abbreviations via an E entry for a structure element</a></li>
+      <li><a href="pdf/PDF8">PDF8: 構造要素の E エントリによって略語の定義を提供する</a></li>
       
-      <li><a href="pdf/PDF9">PDF9: Providing headings by marking content with heading tags in PDF documents</a></li>
+      <li><a href="pdf/PDF9">PDF9: PDF 文書内のコンテンツを見出しタグでマークアップすることによって見出しを作成する</a></li>
       
-      <li><a href="pdf/PDF10">PDF10: Providing labels for interactive form controls in PDF documents</a></li>
+      <li><a href="pdf/PDF10">PDF10: PDF 文書内のインタラクティブなフォームコントロールにラベルを付ける</a></li>
       
-      <li><a href="pdf/PDF11">PDF11: Providing links and link text using the Link annotation and the /Link structure element in PDF documents</a></li>
+      <li><a href="pdf/PDF11">PDF11: PDF 文書内で Link アノテーションと /Link 構造要素を使用してリンクとリンクテキストを提供する</a></li>
       
-      <li><a href="pdf/PDF12">PDF12: Providing name, role, value information for form fields in PDF documents</a></li>
+      <li><a href="pdf/PDF12">PDF12: PDF 文書内のフォームフィールドの名前 (name)、役割 (role)、値 (value) 情報を提供する</a></li>
       
-      <li><a href="pdf/PDF13">PDF13: Providing replacement text using the /Alt entry for links in PDF documents</a></li>
+      <li><a href="pdf/PDF13">PDF13: PDF 文書内のリンクに対して /Alt エントリを使用して置換テキストを提供する</a></li>
       
-      <li><a href="pdf/PDF14">PDF14: Providing running headers and footers in PDF documents</a></li>
+      <li><a href="pdf/PDF14">PDF14: PDF 文書内に連続するヘッダーとフッターを提供する</a></li>
       
-      <li><a href="pdf/PDF15">PDF15: Providing submit buttons with the submit-form action in PDF forms</a></li>
+      <li><a href="pdf/PDF15">PDF15: PDF フォームで送信フォームアクションのある送信ボタンを提供する</a></li>
       
-      <li><a href="pdf/PDF16">PDF16: Setting the default language using the /Lang entry in the document catalog of a PDF document</a></li>
+      <li><a href="pdf/PDF16">PDF16: PDF 文書の文書カタログ内の /Lang エントリを使用して主たる言語を設定する</a></li>
       
-      <li><a href="pdf/PDF17">PDF17: Specifying consistent page numbering for PDF documents</a></li>
+      <li><a href="pdf/PDF17">PDF17: PDF 文書に一貫性のあるページ番号を指定する</a></li>
       
-      <li><a href="pdf/PDF18">PDF18: Specifying the document title using the Title entry in the document information dictionary of a PDF document</a></li>
+      <li><a href="pdf/PDF18">PDF18: PDF 文書の文書情報辞書内の Title エントリを使用して文書のタイトルを指定する</a></li>
       
-      <li><a href="pdf/PDF19">PDF19: Specifying the language for a passage or phrase with the Lang entry in PDF documents</a></li>
+      <li><a href="pdf/PDF19">PDF19: PDF 文書内で Lang エントリを使用して節や句の言語を指定する</a></li>
       
-      <li><a href="pdf/PDF20">PDF20: Using Adobe Acrobat Pro's Table Editor to repair mistagged tables</a></li>
+      <li><a href="pdf/PDF20">PDF20: 間違ってタグ付けされているテーブルを修復するために、Adobe Acrobat Pro のテーブルエディタを使用する</a></li>
       
-      <li><a href="pdf/PDF21">PDF21: Using List tags for lists in PDF documents</a></li>
+      <li><a href="pdf/PDF21">PDF21: PDF 文書内のリストにリストタグを使用する</a></li>
       
-      <li><a href="pdf/PDF22">PDF22: Indicating when user input falls outside the required format or values in PDF forms</a></li>
+      <li><a href="pdf/PDF22">PDF22: PDF フォームにおいて、利用者の入力が必須形式又は値の範囲外となった場合に、そのことを明示する</a></li>
       
-      <li><a href="pdf/PDF23">PDF23: Providing interactive form controls in PDF documents</a></li>
+      <li><a href="pdf/PDF23">PDF23: PDF 文書内でインタラクティブなフォームコントロールを提供する</a></li>
       
     </ul>
-  <h2 id="server-side-script">Server-Side Script Techniques<span class="permalink"><a href="#server-side-script" aria-label="Permalink for Server-Side Script Techniques" title="Permalink for Server-Side Script Techniques"><span>§</span></a></span></h2>
+  <h2 id="server-side-script">サーバサイドスクリプトのテクニック<span class="permalink"><a href="#server-side-script" aria-label="サーバサイドスクリプトのテクニックへのパーマリンク" title="サーバサイドスクリプトのテクニックへのパーマリンク"><span>§</span></a></span></h2>
 
     <ul class="toc-wcag-docs">
       
-      <li><a href="server-side-script/SVR1">SVR1: Implementing automatic redirects on the server side instead of on the
-	client side</a></li>
+      <li><a href="server-side-script/SVR1">SVR1: クライアントサイドではなく、サーバーサイドで自動リダイレクトを実装する</a></li>
       
-      <li><a href="server-side-script/SVR2">SVR2: Using .htaccess to ensure that the only way to access non-conforming content is from conforming content</a></li>
+      <li><a href="server-side-script/SVR2">SVR2: 適合しているコンテンツからのみ、適合していないコンテンツにアクセスできるように、.htaccess を使用する</a></li>
       
-      <li><a href="server-side-script/SVR3">SVR3: Using HTTP referer to ensure that the only way to access non-conforming content is from conforming content</a></li>
+      <li><a href="server-side-script/SVR3">SVR3: 適合しているコンテンツからのみ、適合していないコンテンツにアクセスできるように、HTTP リファラを使用する</a></li>
       
-      <li><a href="server-side-script/SVR4">SVR4: Allowing users to provide preferences for the display of conforming alternate versions</a></li>
+      <li><a href="server-side-script/SVR4">SVR4: 適合している代替版の表示に関する設定を利用者が行えるようにする</a></li>
       
-      <li><a href="server-side-script/SVR5">SVR5: Specifying the default language in the HTTP header</a></li>
+      <li><a href="server-side-script/SVR5">SVR5: HTTP ヘッダーにデフォルト言語を指定する</a></li>
       
     </ul>
-  <h2 id="smil">SMIL Techniques<span class="permalink"><a href="#smil" aria-label="Permalink for SMIL Techniques" title="Permalink for SMIL Techniques"><span>§</span></a></span></h2>
+  <h2 id="smil">SMIL のテクニック<span class="permalink"><a href="#smil" aria-label="SMIL のテクニックへのパーマリンク" title="SMIL のテクニックへのパーマリンク"><span>§</span></a></span></h2>
 
     <ul class="toc-wcag-docs">
       
-      <li><a href="smil/SM1">SM1: Adding extended audio description in SMIL 1.0</a></li>
+      <li><a href="smil/SM1">SM1: SMIL 1.0 で拡張音声解説を追加する</a></li>
       
-      <li><a href="smil/SM2">SM2: Adding extended audio description in SMIL 2.0</a></li>
+      <li><a href="smil/SM2">SM2: SMIL 2.0 で拡張音声解説を追加する</a></li>
       
-      <li><a href="smil/SM6">SM6: Providing audio description in SMIL 1.0</a></li>
+      <li><a href="smil/SM6">SM6: SMIL 1.0 で音声解説を提供する</a></li>
       
-      <li><a href="smil/SM7">SM7: Providing audio description in SMIL 2.0</a></li>
+      <li><a href="smil/SM7">SM7: SMIL 2.0 で音声解説を提供する</a></li>
       
-      <li><a href="smil/SM11">SM11: Providing captions through synchronized text streams in SMIL 1.0</a></li>
+      <li><a href="smil/SM11">SM11: SMIL 1.0 で同期したテキストストリームによるキャプションを提供する</a></li>
       
-      <li><a href="smil/SM12">SM12: Providing captions through synchronized text streams in SMIL 2.0</a></li>
+      <li><a href="smil/SM12">SM12: SMIL 2.0 で同期したテキストストリームによるキャプションを提供する</a></li>
       
-      <li><a href="smil/SM13">SM13: Providing sign language interpretation through synchronized video streams in SMIL 1.0</a></li>
+      <li><a href="smil/SM13">SM13: SMIL 1.0 で、同期した映像ストリームを通じて手話通訳を提供する</a></li>
       
-      <li><a href="smil/SM14">SM14: Providing sign language interpretation through synchronized video
-   streams in SMIL 2.0</a></li>
+      <li><a href="smil/SM14">SM14: SMIL 2.0 で、同期した映像ストリームを通じて手話通訳を提供する</a></li>
       
     </ul>
-  <h2 id="text">Plain-Text Techniques<span class="permalink"><a href="#text" aria-label="Permalink for Plain-Text Techniques" title="Permalink for Plain-Text Techniques"><span>§</span></a></span></h2>
+  <h2 id="text">プレーンテキストのテクニック<span class="permalink"><a href="#text" aria-label="プレーンテキストのテクニックへのパーマリンク" title="プレーンテキストのテクニックへのパーマリンク"><span>§</span></a></span></h2>
 
     <ul class="toc-wcag-docs">
       
-      <li><a href="text/T1">T1: Using standard text formatting conventions for paragraphs</a></li>
+      <li><a href="text/T1">T1: 段落を表現する標準的なテキストの書式を使用する</a></li>
       
-      <li><a href="text/T2">T2: Using standard text formatting conventions for lists</a></li>
+      <li><a href="text/T2">T2: リストを表現する標準的なテキストの書式を使用する</a></li>
       
-      <li><a href="text/T3">T3: Using standard text formatting conventions for headings</a></li>
+      <li><a href="text/T3">T3: 見出しを表現する標準的なテキストの書式を使用する</a></li>
       
     </ul>
   
@@ -1028,7 +985,7 @@
 
 
 		<section id="changelog">
-			<h2>Change Log</h2>
+			<h2>変更点</h2>
 			<p>A list of new, removed or significantly updated techniques:</p>
 			<ol>
   <li><time datetime="2025-04-22">22 Apr 2025</time>: Added <a href="failures/F112">F112: Failure of Success Criterion 2.2.2 due to using blinking content that lasts for more than five seconds without a mechanism to stop it</a></li>

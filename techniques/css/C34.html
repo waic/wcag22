@@ -1,7 +1,7 @@
 <!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" lang="ja"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>C34: 固定されていないスティッキーヘッダー/フッターに、メディアクエリーを利用する | WAI | W3C</title>
+    <title>C34: 固定されていないスティッキーヘッダー/フッターに、メディアクエリを使用する | WAI | W3C</title>
     
   
 
@@ -67,7 +67,7 @@
 
 <main id="main" class="standalone-resource__main">
     
-<h1><span>テクニック C34:</span>固定されていないスティッキーヘッダー/フッターに、メディアクエリーを利用する</h1>
+<h1><span>テクニック C34:</span>固定されていないスティッキーヘッダー/フッターに、メディアクエリを使用する</h1>
 
 
 
@@ -99,7 +99,7 @@
     
     <section id="description">
       <h2>解説</h2>
-      <p>このテクニックの目的は、十分なスペースがあるとき、コンテンツをスティッキーヘッダー及びフッターで表示できるようにすることである。これは、ビューポートの使用可能なスペースに適応する、<code class="language-css">min-height</code>、<code class="language-css">max-height</code>、及び <code class="language-css">min-width</code> メディアクエリー技術を使用することで行われる。</p>
+      <p>このテクニックの目的は、十分なスペースがあるとき、コンテンツをスティッキーヘッダー及びフッターで表示できるようにすることである。これは、ビューポートの使用可能なスペースに適応する、<code class="language-css">min-height</code>、<code class="language-css">max-height</code>、及び <code class="language-css">min-width</code> メディアクエリ技術を使用することで行われる。</p>
 
       <p>スティッキー領域は常にビューポートに表示されたままになるが、他のコンテンツはスクロール時にその下に消える。コンテンツの視認性の点では、これはデスクトップ及び縦向きのモバイルデバイスでは問題にならないことが多い。ただし、モバイルデバイスを横向きで使用している場合、又は、デスクトップでズームインしている場合は、スティッキー領域が画面の大部分を遮ることがある。つまり、スティッキー領域の高さのために、ページの内容を表示するための画面の一部分だけが残る場合がある。</p>
       
@@ -112,9 +112,9 @@
 
       <p>固定されていないヘッダー/フッターの基本的な使い方は、次のとおりである:</p>
       <ol>
-        <li>メディアクエリーの <code class="language-css">min-height</code> プロパティを使用して、最初のスティッキー領域を定義する。これにより、使用可能なスペースに応じて固定又は非固定にする。</li>
+        <li>メディアクエリの <code class="language-css">min-height</code> プロパティを使用して、最初のスティッキー領域を定義する。これにより、使用可能なスペースに応じて固定又は非固定にする。</li>
 
-        <li>特定のビューポートサイズのメディアクエリー <code class="language-css">min-width</code> 及び <code class="language-css">max-height</code> プロパティを使用して他のスティッキー領域を定義する。これにより、例えばタブレットの場合、デバイスの縦向き又は横向きの位置の使用可能なスペースに応じて固定又は非固定にする。</li>
+        <li>特定のビューポートサイズのメディアクエリ <code class="language-css">min-width</code> 及び <code class="language-css">max-height</code> プロパティを使用して他のスティッキー領域を定義する。これにより、例えばタブレットの場合、デバイスの縦向き又は横向きの位置の使用可能なスペースに応じて固定又は非固定にする。</li>
       </ol>
 
     </section>
@@ -122,7 +122,7 @@
       <h2>事例</h2>
       <section class="example" id="example-1-un-fix-sticky-headers-/-footers-in-html-and-css">
         <h3>事例 1: HTML 及び CSS でスティッキーヘッダー/フッターを固定しない</h3>
-        <p>次の例では、HTML 及び CSS を使用して、スティッキーヘッダー/フッターの固定を解除している。ビューポートの高さが制限される又は方向が変更されると、スティッキー領域は固定されなくなる。<code class="language-css">min-height</code> プロパティがメディアクエリーによって定義されたビューポートのスペースに一致する場合、スティッキーでない領域は固定され、その逆も同様となる。この例では、CSS の <code class="language-css">min-height</code>、<code class="language-css">max-height</code>、及び <code class="language-css">min-width</code> メディアクエリープロパティーを使用する。</p>
+        <p>次の例では、HTML 及び CSS を使用して、スティッキーヘッダー/フッターの固定を解除している。ビューポートの高さが制限される又は方向が変更されると、スティッキー領域は固定されなくなる。<code class="language-css">min-height</code> プロパティがメディアクエリによって定義されたビューポートのスペースに一致する場合、スティッキーでない領域は固定され、その逆も同様となる。この例では、CSS の <code class="language-css">min-height</code>、<code class="language-css">max-height</code>、及び <code class="language-css">min-width</code> メディアクエリプロパティを使用する。</p>
 <pre xml:space="preserve"><code class="language-html">
 &lt;!DOCTYPE html&gt;
 &lt;html lang="en"&gt;
@@ -213,10 +213,10 @@
         <ol>
           <li>デバイス/ユーザエージェント上のコンテンツを縦向きモードで表示する。</li>
           <li>方向を横向きに変更する。</li>
-          <li>既存のメディアクエリーの設定に応じて、スティッキーヘッダー及びスティッキーフッターが固定解除されるかどうかをチェックする。</li>
+          <li>既存のメディアクエリの設定に応じて、スティッキーヘッダー及びスティッキーフッターが固定解除されるかどうかをチェックする。</li>
           <li>開始時のビューポートの幅を 1280x1024 CSS ピクセルとし、デスクトップ/ユーザエージェントにコンテンツを表示する。</li>
           <li>ビューポートの幅と高さを変更する、又はブラウザのズーム機能を使用する。</li>
-          <li>既存のメディアクエリーの設定に応じて、スティッキーヘッダー及びフッターが、特定のサイズで固定解除されるかどうかをチェックする。</li>
+          <li>既存のメディアクエリの設定に応じて、スティッキーヘッダー及びフッターが、特定のサイズで固定解除されるかどうかをチェックする。</li>
         </ol>
       </section>
       <section class="test-results" id="expected-results">
